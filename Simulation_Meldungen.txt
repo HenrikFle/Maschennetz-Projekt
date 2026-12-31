@@ -1,0 +1,1870 @@
+Variante Ausfall Strecke 1611 geöffnet
+Projekt wurde mit einer Version 10.9.9.4 von NEPLAN gespeichert.
+Finished loading project MN_1_Altstadt - Reduzierung in 1,266 sec
+Aufbau des Plans begonnen...
+Elemente/ Knoten zum Plan hinzugefügt...
+Verbindungen/ Leitungen zum Plan hinzugefügt...
+Schutzgeräte/Messgeräte/Trenner,... zum Plan hinzugefügt...
+Hilfsgrafiken zum Plan hinzugefügt...
+Plan aufgebaut...
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Lastfluss für Projekt MN_1_Altstadt - Reduzierung/Szenario Ausfall Strecke 1611 um 12/30/2026 2:40:48 PM wird gestaret
+Alte Resultate werden gelöscht
+Lastfluss gestartet für Projekt: MN_1_Altstadt - Reduzierung Szenario: Ausfall Strecke 1611 und Betriebsdaten: Default
+Topologieerkennung gestartet ...
+Erw. Newton-Raphson
+Netzaufbau gestartet ...
+Area/Zone des Elements unterscheidet sich von seinem angeschlossenen Knoten. Area/Zone wird vom angeschlossenen Knoten übernommen.
+Element                  Knoten                 
+(ID=Load-527162182)      (ID=Bus-527782407)     
+(ID=Load-501674658)      (ID=Bus-501674694)     
+(ID=Load-501674006)      (ID=6464759)           
+(ID=Load-501676185)      (ID=6465937)           
+(ID=Load-1799107198)     (ID=Bus-526726099)     
+(ID=Load-501675619)      (ID=6465589)           
+(ID=Load-501677054)      (ID=6466571)           
+(ID=Load-516189793)      (ID=Bus-516189785)     
+(ID=Load-501677263)      (ID=Bus-501677286)     
+(ID=Load-501677183)      (ID=8925442-1)         
+(ID=Load-501674581)      (ID=Bus-501674617)     
+(ID=Load-210893812)      (ID=Bus-526724480)     
+(ID=Load-501676892)      (ID=Bus-501676929)     
+(ID=Load-501677590)      (ID=Bus-501677618)     
+(ID=Load-501674468)      (ID=6465731)           
+(ID=Load-510231254)      (ID=Bus-510231249)     
+(ID=Load-501674752)      (ID=Bus-501674772)     
+(ID=Load-501677901)      (ID=Bus-501677926)     
+(ID=Load-501674315)      (ID=Bus-501674399)     
+(ID=Load-519990036)      (ID=Bus-519990025)     
+(ID=Load-512034620)      (ID=Bus-512034604)     
+(ID=Load-1400329651)     (ID=6465725)           
+(ID=Load-624840305)      (ID=6465121)           
+(ID=Load-501675534)      (ID=6466013)           
+(ID=Load-501675403)      (ID=93771633)          
+(ID=Load-501676332)      (ID=6466199)           
+(ID=Load-768318999)      (ID=Bus-526723435)     
+(ID=Load-501676782)      (ID=8071129)           
+(ID=Load-501677341)      (ID=Bus-501677417)     
+(ID=Load-501674162)      (ID=Bus-501674223)     
+(ID=Load-501675952)      (ID=Bus-501675976)     
+(ID=Load-501675830)      (ID=Bus-501675875)     
+(ID=Load-526722503)      (ID=Bus-526722639)     
+(ID=Load-501676025)      (ID=8071159)           
+(ID=Load-501675269)      (ID=6465681)           
+(ID=Load-501677691)      (ID=8071181)           
+(ID=Load-501677997)      (ID=Bus-501678039)     
+Netzaufbau beendet
+...Beginn der Berechnung....
+i    r              |δx|           α              ID                       
+1    1.2078e-001    2.9032e-001    1.0000e+000    (ID=48076475)            
+2    1.2103e-001    2.7541e-001    1.0000e+000    (ID=Area/Zone/Network)     
+3    7.1988e-003    1.9514e-001    1.0000e+000    (ID=37352011)            
+-> Grenzwerte überprüfen ...
+Keine Grenzwerte überschritten
+4    8.2831e-004    2.3121e-002    1.0000e+000    (ID=76051171)            
+Lastfluss konvergierte nach 4 Iterationen
+Netzverluste Wirkleistung:  230.116 kW   
+Netzverluste Blindleistung: 743.040 kvar 
+Ergebnisse zuweisen ...
+Overloaded Elements:
+(ID=8925442)           132.643 %     
+(ID=65991586_Elem)     127.595 %     
+(ID=65990511_Elem)     126.858 %     
+(ID=65992108_Elem)     120.729 %     
+(ID=106941828)         117.817 %     
+(ID=65990990_Elem)     117.011 %     
+(ID=65992983_Elem)     113.914 %     
+(ID=65992485_Elem)     108.791 %     
+(ID=8918550)           107.700 %     
+(ID=8918570)           107.700 %     
+(ID=65986880_Elem)     106.554 %     
+(ID=45569834)          102.064 %     
+(ID=8914358)           102.064 %     
+Elemente mit Delta-Winkelverletzung:
+(ID=65990511_Elem)     3.532 °     
+(ID=65991586_Elem)     3.478 °     
+(ID=65990990_Elem)     3.364 °     
+(ID=65992108_Elem)     3.296 °     
+(ID=65992983_Elem)     3.274 °     
+(ID=65992485_Elem)     3.134 °     
+(ID=65986880_Elem)     3.008 °     
+(ID=66337805_Elem)     2.758 °     
+(ID=66338515_Elem)     2.752 °     
+(ID=66334256_Elem)     2.673 °     
+(ID=66336958_Elem)     2.416 °     
+(ID=66335282_Elem)     2.286 °     
+(ID=66336085_Elem)     2.187 °     
+Knoten mit Spannungsverletzung:
+(ID=6465635)           .400 kV     94.996 %     
+(ID=6465783)           .400 kV     94.982 %     
+(ID=92443941)          .400 kV     94.954 %     
+(ID=8929648-1)         .400 kV     94.953 %     
+(ID=6466553)           .400 kV     94.953 %     
+(ID=41948769)          .400 kV     94.952 %     
+(ID=8070691)           .400 kV     94.941 %     
+(ID=6466013)           .400 kV     94.934 %     
+(ID=8074083)           .400 kV     94.934 %     
+(ID=8923228-1)         .400 kV     94.934 %     
+(ID=8581549)           .400 kV     94.931 %     
+(ID=47753819)          .400 kV     94.916 %     
+(ID=47753727)          .400 kV     94.916 %     
+(ID=6371717)           .400 kV     94.916 %     
+(ID=6466433)           .400 kV     94.913 %     
+(ID=8927276-1)         .400 kV     94.913 %     
+(ID=76051161)          .400 kV     94.910 %     
+(ID=37352021)          .400 kV     94.878 %     
+(ID=6466633)           .400 kV     94.874 %     
+(ID=37352017)          .400 kV     94.874 %     
+(ID=6370903)           .400 kV     94.868 %     
+(ID=6330724)           .400 kV     94.845 %     
+(ID=6370639)           .400 kV     94.838 %     
+(ID=6371495)           .400 kV     94.792 %     
+(ID=99064245)          .400 kV     94.786 %     
+(ID=71230701)          .400 kV     94.786 %     
+(ID=8070833)           .400 kV     94.786 %     
+(ID=115827750)         .400 kV     94.774 %     
+(ID=115827761)         .400 kV     94.774 %     
+(ID=45017290)          .400 kV     94.750 %     
+(ID=Bus-501677417)     .400 kV     94.733 %     
+(ID=6371515)           .400 kV     94.725 %     
+(ID=106941834)         .400 kV     94.725 %     
+(ID=6330728)           .400 kV     94.722 %     
+(ID=Bus-501678039)     .400 kV     94.690 %     
+(ID=103223378)         .400 kV     94.689 %     
+(ID=Bus-501674772)     .400 kV     94.674 %     
+(ID=103223424)         .400 kV     94.671 %     
+(ID=6466645)           .400 kV     94.632 %     
+(ID=8929434-1)         .400 kV     94.632 %     
+(ID=8929440-1)         .400 kV     94.632 %     
+(ID=8929428-1)         .400 kV     94.632 %     
+(ID=6323483)           .400 kV     94.606 %     
+(ID=6323487)           .400 kV     94.606 %     
+(ID=Bus-501677618)     .400 kV     94.604 %     
+(ID=92437415)          .400 kV     94.604 %     
+(ID=92444989)          .400 kV     94.581 %     
+(ID=47415359)          .400 kV     94.580 %     
+(ID=8056947)           .400 kV     94.553 %     
+(ID=8579152)           .400 kV     94.553 %     
+Weitere 127 Nachrichten werden nicht angezeigt (Nachrichtenanzahllimit: 50)...
+Abgeschlossen
+Lastfluss beendet für Projekt: MN_1_Altstadt - Reduzierung
+Berechnung beendet am 12/30/2026 2:40:49 PM
+Lade Ergebnisse in den Plan
+Ergebnisse wurden geladen in 00:00:00.3900405
+Variante Base-Network geöffnet
+Projekt wurde mit einer Version 10.9.9.4 von NEPLAN gespeichert.
+Finished loading project 2026-11-13 - MS-Schemaplan - mit Anfragen in 5,304 sec
+Aufbau des Plans begonnen...
+Elemente/ Knoten zum Plan hinzugefügt...
+Verbindungen/ Leitungen zum Plan hinzugefügt...
+Schutzgeräte/Messgeräte/Trenner,... zum Plan hinzugefügt...
+Hilfsgrafiken zum Plan hinzugefügt...
+Plan aufgebaut...
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Variante Base-Network geöffnet
+Projekt wurde mit einer Version 10.9.9.4 von NEPLAN gespeichert.
+Finished loading project MN_1_Altstadt - Reduzierung in 0,462 sec
+Aufbau des Plans begonnen...
+Elemente/ Knoten zum Plan hinzugefügt...
+Verbindungen/ Leitungen zum Plan hinzugefügt...
+Schutzgeräte/Messgeräte/Trenner,... zum Plan hinzugefügt...
+Hilfsgrafiken zum Plan hinzugefügt...
+Plan aufgebaut...
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Variante Ausfall Strecke 1611 geöffnet
+Projekt wurde mit einer Version 10.9.9.4 von NEPLAN gespeichert.
+Finished loading project MN_1_Altstadt - Reduzierung in 0,601 sec
+Aufbau des Plans begonnen...
+Elemente/ Knoten zum Plan hinzugefügt...
+Verbindungen/ Leitungen zum Plan hinzugefügt...
+Schutzgeräte/Messgeräte/Trenner,... zum Plan hinzugefügt...
+Hilfsgrafiken zum Plan hinzugefügt...
+Plan aufgebaut...
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Variante Ausfall Strecke 1613 geöffnet
+Projekt wurde mit einer Version 10.9.9.4 von NEPLAN gespeichert.
+Finished loading project MN_1_Altstadt - Reduzierung in 0,858 sec
+Aufbau des Plans begonnen...
+Elemente/ Knoten zum Plan hinzugefügt...
+Link konnte nicht erzeugt werden für Grafik G-Link-533916137 (ID:4164aae3-e97b-4b8f-8374-6329bdb2b696). (Startelementid 6b08b6ec-a363-4ce0-a2c2-05f12b14101c mit Grafik c5e53996-3e15-44f0-b2a2-ce3aa521c1ce, Endelementid  mit Grafik )
+Verbindungen/ Leitungen zum Plan hinzugefügt...
+Schutzgeräte/Messgeräte/Trenner,... zum Plan hinzugefügt...
+Hilfsgrafiken zum Plan hinzugefügt...
+Plan aufgebaut...
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 2
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Variante Ausfall Strecke 1619 geöffnet
+Projekt wurde mit einer Version 10.9.9.4 von NEPLAN gespeichert.
+Finished loading project MN_1_Altstadt - Reduzierung in 0,717 sec
+Aufbau des Plans begonnen...
+Elemente/ Knoten zum Plan hinzugefügt...
+Verbindungen/ Leitungen zum Plan hinzugefügt...
+Schutzgeräte/Messgeräte/Trenner,... zum Plan hinzugefügt...
+Hilfsgrafiken zum Plan hinzugefügt...
+Plan aufgebaut...
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 2
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Variante Base-Network geöffnet
+Projekt wurde mit einer Version 10.9.9.4 von NEPLAN gespeichert.
+Finished loading project MN_1_Altstadt - Reduzierung in 0,475 sec
+Aufbau des Plans begonnen...
+Elemente/ Knoten zum Plan hinzugefügt...
+Verbindungen/ Leitungen zum Plan hinzugefügt...
+Schutzgeräte/Messgeräte/Trenner,... zum Plan hinzugefügt...
+Hilfsgrafiken zum Plan hinzugefügt...
+Plan aufgebaut...
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Lastfluss für Projekt MN_1_Altstadt - Reduzierung/Szenario Base-Network um 12/31/2026 7:30:43 AM wird gestaret
+Alte Resultate werden gelöscht
+Lastfluss gestartet für Projekt: MN_1_Altstadt - Reduzierung Szenario: Base-Network und Betriebsdaten: Default
+Topologieerkennung gestartet ...
+Erw. Newton-Raphson
+Netzaufbau gestartet ...
+Area/Zone des Elements unterscheidet sich von seinem angeschlossenen Knoten. Area/Zone wird vom angeschlossenen Knoten übernommen.
+Element                  Knoten                 
+(ID=Load-533916108)      (ID=43794054)          
+(ID=Load-533901882)      (ID=Bus-533901914)     
+(ID=Load-527162182)      (ID=Bus-527782407)     
+(ID=Load-501674658)      (ID=Bus-501674694)     
+(ID=Load-501674006)      (ID=6464759)           
+(ID=Load-501679128)      (ID=Bus-501679157)     
+(ID=Load-501678866)      (ID=Bus-501678996)     
+(ID=Load-522492296)      (ID=Bus-522492695)     
+(ID=Load-501676185)      (ID=6465937)           
+(ID=Load-1799107198)     (ID=Bus-526726099)     
+(ID=Load-501679308)      (ID=Bus-501679333)     
+(ID=Load-501675619)      (ID=6465589)           
+(ID=Load-501677054)      (ID=6466571)           
+(ID=Load-516189793)      (ID=Bus-516189785)     
+(ID=Load-501677263)      (ID=Bus-501677286)     
+(ID=Load-501677183)      (ID=8925442-1)         
+(ID=Load-501674581)      (ID=Bus-501674617)     
+(ID=Load-210893812)      (ID=Bus-526724480)     
+(ID=Load-501676892)      (ID=Bus-501676929)     
+(ID=Load-501677590)      (ID=Bus-501677618)     
+(ID=Load-501679535)      (ID=6372861)           
+(ID=Load-501674468)      (ID=6465731)           
+(ID=Load-501679437)      (ID=Bus-501679473)     
+(ID=Load-510231254)      (ID=Bus-510231249)     
+(ID=Load-501674752)      (ID=Bus-501674772)     
+(ID=Load-524228835)      (ID=Bus-511429321)     
+(ID=Load-501677901)      (ID=Bus-501677926)     
+(ID=Load-501674315)      (ID=Bus-501674399)     
+(ID=Load-501673821)      (ID=8052258)           
+(ID=Load-519990036)      (ID=Bus-519990025)     
+(ID=Load-512034620)      (ID=Bus-512034604)     
+(ID=Load-1400329651)     (ID=6465725)           
+(ID=Load-624840305)      (ID=6465121)           
+(ID=Load-501675534)      (ID=6466013)           
+(ID=Load-501679230)      (ID=8932156-1)         
+(ID=Load-501675403)      (ID=93771633)          
+(ID=Load-501676332)      (ID=6466199)           
+(ID=Load-768318999)      (ID=Bus-526723435)     
+(ID=Load-511429330)      (ID=Bus-511429321)     
+(ID=Load-513775521)      (ID=Bus-513775578)     
+(ID=Load-501676782)      (ID=8071129)           
+(ID=Load-501677341)      (ID=Bus-501677417)     
+(ID=Load-501674162)      (ID=Bus-501674223)     
+(ID=Load-501675952)      (ID=Bus-501675976)     
+(ID=Load-501675830)      (ID=Bus-501675875)     
+(ID=Load-526722503)      (ID=Bus-526722639)     
+(ID=Load-501676025)      (ID=8071159)           
+(ID=Load-501675269)      (ID=6465681)           
+(ID=Load-501677691)      (ID=8071181)           
+Weitere 2 Nachrichten werden nicht angezeigt (Nachrichtenanzahllimit: 50)...
+Netzaufbau beendet
+...Beginn der Berechnung....
+i    r              |δx|           α              ID                       
+1    1.2078e-001    2.2256e-001    1.0000e+000    (ID=48076475)            
+2    1.3128e-001    1.7665e-001    1.0000e+000    (ID=Area/Zone/Network)     
+3    1.8577e-002    7.8439e-002    1.0000e+000    (ID=Area/Zone/Network)     
+-> Grenzwerte überprüfen ...
+Keine Grenzwerte überschritten
+4    1.6929e-004    2.5237e-003    1.0000e+000    (ID=48076475)            
+Lastfluss konvergierte nach 4 Iterationen
+Netzverluste Wirkleistung:  213.465 kW   
+Netzverluste Blindleistung: 718.902 kvar 
+Ergebnisse zuweisen ...
+Overloaded Elements:
+(ID=8925442)           131.714 %     
+(ID=106941828)         117.626 %     
+(ID=65987792_Elem)     107.568 %     
+(ID=45569834)          103.364 %     
+(ID=8914358)           103.364 %     
+(ID=65991586_Elem)     101.226 %     
+Elemente mit Delta-Winkelverletzung:
+(ID=65987792_Elem)     2.932 °     
+(ID=65991586_Elem)     2.742 °     
+(ID=65992485_Elem)     2.570 °     
+(ID=65992108_Elem)     2.556 °     
+(ID=65992983_Elem)     2.525 °     
+(ID=65990511_Elem)     2.482 °     
+(ID=66339699_Elem)     2.476 °     
+(ID=65993697_Elem)     2.464 °     
+(ID=65990990_Elem)     2.445 °     
+(ID=66337805_Elem)     2.368 °     
+(ID=65986388_Elem)     2.367 °     
+(ID=66338515_Elem)     2.367 °     
+(ID=66334256_Elem)     2.327 °     
+(ID=65986880_Elem)     2.283 °     
+(ID=66336958_Elem)     2.035 °     
+Knoten mit Spannungsverletzung:
+(ID=6371771)           .400 kV     94.999 %     
+(ID=6467047)           .400 kV     94.960 %     
+(ID=8932648-1)         .400 kV     94.960 %     
+(ID=6373199)           .400 kV     94.915 %     
+(ID=6466807)           .400 kV     94.900 %     
+(ID=70868669-1)        .400 kV     94.900 %     
+(ID=106941834)         .400 kV     94.878 %     
+(ID=6373187)           .400 kV     94.839 %     
+(ID=6466957)           .400 kV     94.822 %     
+(ID=8583035)           .400 kV     94.813 %     
+(ID=6373191)           .400 kV     94.811 %     
+(ID=Bus-501679473)     .400 kV     94.796 %     
+(ID=6373195)           .400 kV     94.750 %     
+(ID=Bus-501678791)     .400 kV     94.619 %     
+(ID=6373207)           .400 kV     94.612 %     
+(ID=Bus-501679333)     .400 kV     94.309 %     
+(ID=Bus-511429321)     .400 kV     93.972 %     
+(ID=6372921)           .400 kV     93.941 %     
+(ID=65459642)          .400 kV     93.941 %     
+(ID=92438301)          .400 kV     93.644 %     
+(ID=8581598)           .400 kV     93.624 %     
+(ID=45001391)          .400 kV     93.477 %     
+(ID=6451173)           .400 kV     93.358 %     
+(ID=45024419)          .400 kV     93.352 %     
+(ID=8580186)           .400 kV     93.344 %     
+(ID=6335259)           .400 kV     93.217 %     
+(ID=72470174)          .400 kV     92.648 %     
+Abgeschlossen
+Lastfluss beendet für Projekt: MN_1_Altstadt - Reduzierung
+Berechnung beendet am 12/31/2026 7:30:43 AM
+Lade Ergebnisse in den Plan
+Ergebnisse wurden geladen in 00:00:00.3172509
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Lastfluss für Projekt MN_1_Altstadt - Reduzierung/Szenario Base-Network um 12/31/2026 7:31:14 AM wird gestaret
+Alte Resultate werden gelöscht
+Lastfluss gestartet für Projekt: MN_1_Altstadt - Reduzierung Szenario: Base-Network und Betriebsdaten: Default
+Topologieerkennung gestartet ...
+Erw. Newton-Raphson
+Netzaufbau gestartet ...
+Area/Zone des Elements unterscheidet sich von seinem angeschlossenen Knoten. Area/Zone wird vom angeschlossenen Knoten übernommen.
+Element                  Knoten                 
+(ID=Load-533916108)      (ID=43794054)          
+(ID=Load-533901882)      (ID=Bus-533901914)     
+(ID=Load-527162182)      (ID=Bus-527782407)     
+(ID=Load-501674658)      (ID=Bus-501674694)     
+(ID=Load-501674006)      (ID=6464759)           
+(ID=Load-501679128)      (ID=Bus-501679157)     
+(ID=Load-501678866)      (ID=Bus-501678996)     
+(ID=Load-522492296)      (ID=Bus-522492695)     
+(ID=Load-501676185)      (ID=6465937)           
+(ID=Load-1799107198)     (ID=Bus-526726099)     
+(ID=Load-501679308)      (ID=Bus-501679333)     
+(ID=Load-501675619)      (ID=6465589)           
+(ID=Load-501677054)      (ID=6466571)           
+(ID=Load-516189793)      (ID=Bus-516189785)     
+(ID=Load-501677263)      (ID=Bus-501677286)     
+(ID=Load-501677183)      (ID=8925442-1)         
+(ID=Load-501674581)      (ID=Bus-501674617)     
+(ID=Load-210893812)      (ID=Bus-526724480)     
+(ID=Load-501676892)      (ID=Bus-501676929)     
+(ID=Load-501677590)      (ID=Bus-501677618)     
+(ID=Load-501679535)      (ID=6372861)           
+(ID=Load-501674468)      (ID=6465731)           
+(ID=Load-501679437)      (ID=Bus-501679473)     
+(ID=Load-510231254)      (ID=Bus-510231249)     
+(ID=Load-501674752)      (ID=Bus-501674772)     
+(ID=Load-524228835)      (ID=Bus-511429321)     
+(ID=Load-501677901)      (ID=Bus-501677926)     
+(ID=Load-501674315)      (ID=Bus-501674399)     
+(ID=Load-501673821)      (ID=8052258)           
+(ID=Load-519990036)      (ID=Bus-519990025)     
+(ID=Load-512034620)      (ID=Bus-512034604)     
+(ID=Load-1400329651)     (ID=6465725)           
+(ID=Load-624840305)      (ID=6465121)           
+(ID=Load-501675534)      (ID=6466013)           
+(ID=Load-501679230)      (ID=8932156-1)         
+(ID=Load-501675403)      (ID=93771633)          
+(ID=Load-501676332)      (ID=6466199)           
+(ID=Load-768318999)      (ID=Bus-526723435)     
+(ID=Load-511429330)      (ID=Bus-511429321)     
+(ID=Load-513775521)      (ID=Bus-513775578)     
+(ID=Load-501676782)      (ID=8071129)           
+(ID=Load-501677341)      (ID=Bus-501677417)     
+(ID=Load-501674162)      (ID=Bus-501674223)     
+(ID=Load-501675952)      (ID=Bus-501675976)     
+(ID=Load-501675830)      (ID=Bus-501675875)     
+(ID=Load-526722503)      (ID=Bus-526722639)     
+(ID=Load-501676025)      (ID=8071159)           
+(ID=Load-501675269)      (ID=6465681)           
+(ID=Load-501677691)      (ID=8071181)           
+Weitere 2 Nachrichten werden nicht angezeigt (Nachrichtenanzahllimit: 50)...
+Netzaufbau beendet
+...Beginn der Berechnung....
+i    r              |δx|           α              ID                       
+1    1.2078e-001    2.2255e-001    1.0000e+000    (ID=48076475)            
+2    1.3128e-001    1.7682e-001    1.0000e+000    (ID=Area/Zone/Network)     
+3    1.8569e-002    7.8590e-002    1.0000e+000    (ID=Area/Zone/Network)     
+-> Grenzwerte überprüfen ...
+Keine Grenzwerte überschritten
+4    1.6974e-004    2.5324e-003    1.0000e+000    (ID=48076475)            
+Lastfluss konvergierte nach 4 Iterationen
+Netzverluste Wirkleistung:  213.691 kW   
+Netzverluste Blindleistung: 720.518 kvar 
+Ergebnisse zuweisen ...
+Overloaded Elements:
+(ID=8925442)           131.711 %     
+(ID=106941828)         117.657 %     
+(ID=65987792_Elem)     107.557 %     
+(ID=45569834)          105.375 %     
+(ID=8914358)           105.375 %     
+(ID=65991586_Elem)     101.299 %     
+Elemente mit Delta-Winkelverletzung:
+(ID=65987792_Elem)     2.932 °     
+(ID=65991586_Elem)     2.746 °     
+(ID=65992485_Elem)     2.575 °     
+(ID=65992108_Elem)     2.567 °     
+(ID=65992983_Elem)     2.536 °     
+(ID=65990511_Elem)     2.483 °     
+(ID=66339699_Elem)     2.483 °     
+(ID=65993697_Elem)     2.466 °     
+(ID=65990990_Elem)     2.446 °     
+(ID=66338515_Elem)     2.391 °     
+(ID=66337805_Elem)     2.385 °     
+(ID=65986388_Elem)     2.368 °     
+(ID=66334256_Elem)     2.367 °     
+(ID=65986880_Elem)     2.284 °     
+(ID=66336958_Elem)     2.049 °     
+Knoten mit Spannungsverletzung:
+(ID=6467047)           .400 kV     94.962 %     
+(ID=8932648-1)         .400 kV     94.962 %     
+(ID=6373199)           .400 kV     94.916 %     
+(ID=70868669-1)        .400 kV     94.901 %     
+(ID=6466807)           .400 kV     94.901 %     
+(ID=106941834)         .400 kV     94.853 %     
+(ID=6373187)           .400 kV     94.840 %     
+(ID=6466957)           .400 kV     94.823 %     
+(ID=8583035)           .400 kV     94.814 %     
+(ID=6373191)           .400 kV     94.812 %     
+(ID=Bus-501679473)     .400 kV     94.797 %     
+(ID=6373195)           .400 kV     94.751 %     
+(ID=Bus-501678791)     .400 kV     94.620 %     
+(ID=6373207)           .400 kV     94.613 %     
+(ID=Bus-501679333)     .400 kV     94.310 %     
+(ID=Bus-511429321)     .400 kV     93.973 %     
+(ID=6372921)           .400 kV     93.942 %     
+(ID=65459642)          .400 kV     93.942 %     
+(ID=92438301)          .400 kV     93.646 %     
+(ID=8581598)           .400 kV     93.626 %     
+(ID=45001391)          .400 kV     93.478 %     
+(ID=6451173)           .400 kV     93.360 %     
+(ID=45024419)          .400 kV     93.354 %     
+(ID=8580186)           .400 kV     93.346 %     
+(ID=6335259)           .400 kV     93.219 %     
+(ID=72470174)          .400 kV     92.649 %     
+Abgeschlossen
+Lastfluss beendet für Projekt: MN_1_Altstadt - Reduzierung
+Berechnung beendet am 12/31/2026 7:31:14 AM
+Lade Ergebnisse in den Plan
+Ergebnisse wurden geladen in 00:00:00.2153223
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Lastfluss für Projekt MN_1_Altstadt - Reduzierung/Szenario Base-Network um 12/31/2026 7:33:20 AM wird gestaret
+Alte Resultate werden gelöscht
+Lastfluss gestartet für Projekt: MN_1_Altstadt - Reduzierung Szenario: Base-Network und Betriebsdaten: Default
+Topologieerkennung gestartet ...
+Erw. Newton-Raphson
+Netzaufbau gestartet ...
+Area/Zone des Elements unterscheidet sich von seinem angeschlossenen Knoten. Area/Zone wird vom angeschlossenen Knoten übernommen.
+Element                  Knoten                 
+(ID=Load-533916108)      (ID=43794054)          
+(ID=Load-533901882)      (ID=Bus-533901914)     
+(ID=Load-527162182)      (ID=Bus-527782407)     
+(ID=Load-501674658)      (ID=Bus-501674694)     
+(ID=Load-501674006)      (ID=6464759)           
+(ID=Load-501679128)      (ID=Bus-501679157)     
+(ID=Load-501678866)      (ID=Bus-501678996)     
+(ID=Load-522492296)      (ID=Bus-522492695)     
+(ID=Load-501676185)      (ID=6465937)           
+(ID=Load-1799107198)     (ID=Bus-526726099)     
+(ID=Load-501679308)      (ID=Bus-501679333)     
+(ID=Load-501675619)      (ID=6465589)           
+(ID=Load-501677054)      (ID=6466571)           
+(ID=Load-516189793)      (ID=Bus-516189785)     
+(ID=Load-501677263)      (ID=Bus-501677286)     
+(ID=Load-501677183)      (ID=8925442-1)         
+(ID=Load-501674581)      (ID=Bus-501674617)     
+(ID=Load-210893812)      (ID=Bus-526724480)     
+(ID=Load-501676892)      (ID=Bus-501676929)     
+(ID=Load-501677590)      (ID=Bus-501677618)     
+(ID=Load-501679535)      (ID=6372861)           
+(ID=Load-501674468)      (ID=6465731)           
+(ID=Load-501679437)      (ID=Bus-501679473)     
+(ID=Load-510231254)      (ID=Bus-510231249)     
+(ID=Load-501674752)      (ID=Bus-501674772)     
+(ID=Load-524228835)      (ID=Bus-511429321)     
+(ID=Load-501677901)      (ID=Bus-501677926)     
+(ID=Load-501674315)      (ID=Bus-501674399)     
+(ID=Load-501673821)      (ID=8052258)           
+(ID=Load-519990036)      (ID=Bus-519990025)     
+(ID=Load-512034620)      (ID=Bus-512034604)     
+(ID=Load-1400329651)     (ID=6465725)           
+(ID=Load-624840305)      (ID=6465121)           
+(ID=Load-501675534)      (ID=6466013)           
+(ID=Load-501679230)      (ID=8932156-1)         
+(ID=Load-501675403)      (ID=93771633)          
+(ID=Load-501676332)      (ID=6466199)           
+(ID=Load-768318999)      (ID=Bus-526723435)     
+(ID=Load-511429330)      (ID=Bus-511429321)     
+(ID=Load-513775521)      (ID=Bus-513775578)     
+(ID=Load-501676782)      (ID=8071129)           
+(ID=Load-501677341)      (ID=Bus-501677417)     
+(ID=Load-501674162)      (ID=Bus-501674223)     
+(ID=Load-501675952)      (ID=Bus-501675976)     
+(ID=Load-501675830)      (ID=Bus-501675875)     
+(ID=Load-526722503)      (ID=Bus-526722639)     
+(ID=Load-501676025)      (ID=8071159)           
+(ID=Load-501675269)      (ID=6465681)           
+(ID=Load-501677691)      (ID=8071181)           
+Weitere 2 Nachrichten werden nicht angezeigt (Nachrichtenanzahllimit: 50)...
+Netzaufbau beendet
+...Beginn der Berechnung....
+i    r              |δx|           α              ID                       
+1    1.2078e-001    2.2252e-001    1.0000e+000    (ID=48076475)            
+2    1.3128e-001    1.7711e-001    1.0000e+000    (ID=Area/Zone/Network)     
+3    1.8566e-002    7.8859e-002    1.0000e+000    (ID=Area/Zone/Network)     
+-> Grenzwerte überprüfen ...
+Keine Grenzwerte überschritten
+4    1.6977e-004    2.5334e-003    1.0000e+000    (ID=48076475)            
+Lastfluss konvergierte nach 4 Iterationen
+Netzverluste Wirkleistung:  213.479 kW   
+Netzverluste Blindleistung: 721.513 kvar 
+Ergebnisse zuweisen ...
+Overloaded Elements:
+(ID=8925442)           131.709 %     
+(ID=106941828)         117.654 %     
+(ID=65987792_Elem)     107.547 %     
+(ID=45569834)          104.547 %     
+(ID=8914358)           104.547 %     
+(ID=65991586_Elem)     101.408 %     
+Elemente mit Delta-Winkelverletzung:
+(ID=65987792_Elem)     2.932 °     
+(ID=65991586_Elem)     2.751 °     
+(ID=65992485_Elem)     2.584 °     
+(ID=65992108_Elem)     2.571 °     
+(ID=65992983_Elem)     2.538 °     
+(ID=66339699_Elem)     2.485 °     
+(ID=65990511_Elem)     2.484 °     
+(ID=65993697_Elem)     2.467 °     
+(ID=65990990_Elem)     2.446 °     
+(ID=66338515_Elem)     2.397 °     
+(ID=66337805_Elem)     2.391 °     
+(ID=66334256_Elem)     2.379 °     
+(ID=65986388_Elem)     2.368 °     
+(ID=65986880_Elem)     2.285 °     
+(ID=66336958_Elem)     2.073 °     
+Knoten mit Spannungsverletzung:
+(ID=6467047)           .400 kV     94.963 %     
+(ID=8932648-1)         .400 kV     94.963 %     
+(ID=6373199)           .400 kV     94.917 %     
+(ID=70868669-1)        .400 kV     94.902 %     
+(ID=6466807)           .400 kV     94.902 %     
+(ID=106941834)         .400 kV     94.855 %     
+(ID=6373187)           .400 kV     94.841 %     
+(ID=6466957)           .400 kV     94.824 %     
+(ID=8583035)           .400 kV     94.815 %     
+(ID=6373191)           .400 kV     94.813 %     
+(ID=Bus-501679473)     .400 kV     94.798 %     
+(ID=6373195)           .400 kV     94.752 %     
+(ID=Bus-501678791)     .400 kV     94.621 %     
+(ID=6373207)           .400 kV     94.614 %     
+(ID=Bus-501679333)     .400 kV     94.311 %     
+(ID=Bus-511429321)     .400 kV     93.974 %     
+(ID=6372921)           .400 kV     93.943 %     
+(ID=65459642)          .400 kV     93.943 %     
+(ID=92438301)          .400 kV     93.648 %     
+(ID=8581598)           .400 kV     93.628 %     
+(ID=45001391)          .400 kV     93.479 %     
+(ID=6451173)           .400 kV     93.362 %     
+(ID=45024419)          .400 kV     93.356 %     
+(ID=8580186)           .400 kV     93.348 %     
+(ID=6335259)           .400 kV     93.221 %     
+(ID=72470174)          .400 kV     92.650 %     
+Abgeschlossen
+Lastfluss beendet für Projekt: MN_1_Altstadt - Reduzierung
+Berechnung beendet am 12/31/2026 7:33:20 AM
+Lade Ergebnisse in den Plan
+Ergebnisse wurden geladen in 00:00:00.3232891
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Lastfluss für Projekt MN_1_Altstadt - Reduzierung/Szenario Base-Network um 12/31/2026 7:33:44 AM wird gestaret
+Alte Resultate werden gelöscht
+Lastfluss gestartet für Projekt: MN_1_Altstadt - Reduzierung Szenario: Base-Network und Betriebsdaten: Default
+Topologieerkennung gestartet ...
+Erw. Newton-Raphson
+Netzaufbau gestartet ...
+Area/Zone des Elements unterscheidet sich von seinem angeschlossenen Knoten. Area/Zone wird vom angeschlossenen Knoten übernommen.
+Element                  Knoten                 
+(ID=Load-533916108)      (ID=43794054)          
+(ID=Load-533901882)      (ID=Bus-533901914)     
+(ID=Load-527162182)      (ID=Bus-527782407)     
+(ID=Load-501674658)      (ID=Bus-501674694)     
+(ID=Load-501674006)      (ID=6464759)           
+(ID=Load-501679128)      (ID=Bus-501679157)     
+(ID=Load-501678866)      (ID=Bus-501678996)     
+(ID=Load-522492296)      (ID=Bus-522492695)     
+(ID=Load-501676185)      (ID=6465937)           
+(ID=Load-1799107198)     (ID=Bus-526726099)     
+(ID=Load-501679308)      (ID=Bus-501679333)     
+(ID=Load-501675619)      (ID=6465589)           
+(ID=Load-501677054)      (ID=6466571)           
+(ID=Load-516189793)      (ID=Bus-516189785)     
+(ID=Load-501677263)      (ID=Bus-501677286)     
+(ID=Load-501677183)      (ID=8925442-1)         
+(ID=Load-501674581)      (ID=Bus-501674617)     
+(ID=Load-210893812)      (ID=Bus-526724480)     
+(ID=Load-501676892)      (ID=Bus-501676929)     
+(ID=Load-501677590)      (ID=Bus-501677618)     
+(ID=Load-501679535)      (ID=6372861)           
+(ID=Load-501674468)      (ID=6465731)           
+(ID=Load-501679437)      (ID=Bus-501679473)     
+(ID=Load-510231254)      (ID=Bus-510231249)     
+(ID=Load-501674752)      (ID=Bus-501674772)     
+(ID=Load-524228835)      (ID=Bus-511429321)     
+(ID=Load-501677901)      (ID=Bus-501677926)     
+(ID=Load-501674315)      (ID=Bus-501674399)     
+(ID=Load-501673821)      (ID=8052258)           
+(ID=Load-519990036)      (ID=Bus-519990025)     
+(ID=Load-512034620)      (ID=Bus-512034604)     
+(ID=Load-1400329651)     (ID=6465725)           
+(ID=Load-624840305)      (ID=6465121)           
+(ID=Load-501675534)      (ID=6466013)           
+(ID=Load-501679230)      (ID=8932156-1)         
+(ID=Load-501675403)      (ID=93771633)          
+(ID=Load-501676332)      (ID=6466199)           
+(ID=Load-768318999)      (ID=Bus-526723435)     
+(ID=Load-511429330)      (ID=Bus-511429321)     
+(ID=Load-513775521)      (ID=Bus-513775578)     
+(ID=Load-501676782)      (ID=8071129)           
+(ID=Load-501677341)      (ID=Bus-501677417)     
+(ID=Load-501674162)      (ID=Bus-501674223)     
+(ID=Load-501675952)      (ID=Bus-501675976)     
+(ID=Load-501675830)      (ID=Bus-501675875)     
+(ID=Load-526722503)      (ID=Bus-526722639)     
+(ID=Load-501676025)      (ID=8071159)           
+(ID=Load-501675269)      (ID=6465681)           
+(ID=Load-501677691)      (ID=8071181)           
+Weitere 2 Nachrichten werden nicht angezeigt (Nachrichtenanzahllimit: 50)...
+Netzaufbau beendet
+...Beginn der Berechnung....
+i    r              |δx|           α              ID                       
+1    1.2078e-001    2.2248e-001    1.0000e+000    (ID=48076475)            
+2    1.3128e-001    1.7717e-001    1.0000e+000    (ID=Area/Zone/Network)     
+3    1.8558e-002    7.8919e-002    1.0000e+000    (ID=Area/Zone/Network)     
+-> Grenzwerte überprüfen ...
+Keine Grenzwerte überschritten
+4    1.7046e-004    2.5462e-003    1.0000e+000    (ID=48076475)            
+Lastfluss konvergierte nach 4 Iterationen
+Netzverluste Wirkleistung:  213.594 kW   
+Netzverluste Blindleistung: 723.244 kvar 
+Ergebnisse zuweisen ...
+Overloaded Elements:
+(ID=8925442)           131.706 %     
+(ID=106941828)         117.771 %     
+(ID=65987792_Elem)     107.535 %     
+(ID=45569834)          105.351 %     
+(ID=8914358)           105.351 %     
+(ID=65991586_Elem)     101.466 %     
+Elemente mit Delta-Winkelverletzung:
+(ID=65987792_Elem)     2.932 °     
+(ID=65991586_Elem)     2.755 °     
+(ID=65992485_Elem)     2.587 °     
+(ID=65992108_Elem)     2.586 °     
+(ID=65992983_Elem)     2.558 °     
+(ID=66339699_Elem)     2.495        
+(ID=65990511_Elem)     2.486 °     
+(ID=65993697_Elem)     2.470 °     
+(ID=66338515_Elem)     2.451 °     
+(ID=65990990_Elem)     2.448 °     
+(ID=66337805_Elem)     2.406 °     
+(ID=66334256_Elem)     2.404 °     
+(ID=65986388_Elem)     2.368 °     
+(ID=65986880_Elem)     2.285 °     
+(ID=66336958_Elem)     2.081 °     
+Knoten mit Spannungsverletzung:
+(ID=6467047)           .400 kV     94.964 %     
+(ID=8932648-1)         .400 kV     94.964 %     
+(ID=6373199)           .400 kV     94.919 %     
+(ID=6466807)           .400 kV     94.904 %     
+(ID=70868669-1)        .400 kV     94.904 %     
+(ID=6373187)           .400 kV     94.842 %     
+(ID=6466957)           .400 kV     94.826 %     
+(ID=8583035)           .400 kV     94.817 %     
+(ID=6373191)           .400 kV     94.814 %     
+(ID=Bus-501679473)     .400 kV     94.800 %     
+(ID=106941834)         .400 kV     94.761 %     
+(ID=6373195)           .400 kV     94.753 %     
+(ID=Bus-501678791)     .400 kV     94.622 %     
+(ID=6373207)           .400 kV     94.615 %     
+(ID=Bus-501679333)     .400 kV     94.313 %     
+(ID=Bus-511429321)     .400 kV     93.975 %     
+(ID=6372921)           .400 kV     93.944 %     
+(ID=65459642)          .400 kV     93.944 %     
+(ID=92438301)          .400 kV     93.650 %     
+(ID=8581598)           .400 kV     93.630 %     
+(ID=45001391)          .400 kV     93.480 %     
+(ID=6451173)           .400 kV     93.364 %     
+(ID=45024419)          .400 kV     93.358 %     
+(ID=8580186)           .400 kV     93.350 %     
+(ID=6335259)           .400 kV     93.223 %     
+(ID=72470174)          .400 kV     92.652 %     
+Abgeschlossen
+Lastfluss beendet für Projekt: MN_1_Altstadt - Reduzierung
+Berechnung beendet am 12/31/2026 7:33:44 AM
+Lade Ergebnisse in den Plan
+Ergebnisse wurden geladen in 00:00:00.2123281
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Lastfluss für Projekt MN_1_Altstadt - Reduzierung/Szenario Base-Network um 12/31/2026 7:35:04 AM wird gestaret
+Alte Resultate werden gelöscht
+Lastfluss gestartet für Projekt: MN_1_Altstadt - Reduzierung Szenario: Base-Network und Betriebsdaten: Default
+Topologieerkennung gestartet ...
+Erw. Newton-Raphson
+Netzaufbau gestartet ...
+Area/Zone des Elements unterscheidet sich von seinem angeschlossenen Knoten. Area/Zone wird vom angeschlossenen Knoten übernommen.
+Element                  Knoten                 
+(ID=Load-533916108)      (ID=43794054)          
+(ID=Load-533901882)      (ID=Bus-533901914)     
+(ID=Load-527162182)      (ID=Bus-527782407)     
+(ID=Load-501674658)      (ID=Bus-501674694)     
+(ID=Load-501674006)      (ID=6464759)           
+(ID=Load-501679128)      (ID=Bus-501679157)     
+(ID=Load-501678866)      (ID=Bus-501678996)     
+(ID=Load-522492296)      (ID=Bus-522492695)     
+(ID=Load-501676185)      (ID=6465937)           
+(ID=Load-1799107198)     (ID=Bus-526726099)     
+(ID=Load-501679308)      (ID=Bus-501679333)     
+(ID=Load-501675619)      (ID=6465589)           
+(ID=Load-501677054)      (ID=6466571)           
+(ID=Load-516189793)      (ID=Bus-516189785)     
+(ID=Load-501677263)      (ID=Bus-501677286)     
+(ID=Load-501677183)      (ID=8925442-1)         
+(ID=Load-501674581)      (ID=Bus-501674617)     
+(ID=Load-210893812)      (ID=Bus-526724480)     
+(ID=Load-501676892)      (ID=Bus-501676929)     
+(ID=Load-501677590)      (ID=Bus-501677618)     
+(ID=Load-501679535)      (ID=6372861)           
+(ID=Load-501674468)      (ID=6465731)           
+(ID=Load-501679437)      (ID=Bus-501679473)     
+(ID=Load-510231254)      (ID=Bus-510231249)     
+(ID=Load-501674752)      (ID=Bus-501674772)     
+(ID=Load-524228835)      (ID=Bus-511429321)     
+(ID=Load-501677901)      (ID=Bus-501677926)     
+(ID=Load-501674315)      (ID=Bus-501674399)     
+(ID=Load-501673821)      (ID=8052258)           
+(ID=Load-519990036)      (ID=Bus-519990025)     
+(ID=Load-512034620)      (ID=Bus-512034604)     
+(ID=Load-1400329651)     (ID=6465725)           
+(ID=Load-624840305)      (ID=6465121)           
+(ID=Load-501675534)      (ID=6466013)           
+(ID=Load-501679230)      (ID=8932156-1)         
+(ID=Load-501675403)      (ID=93771633)          
+(ID=Load-501676332)      (ID=6466199)           
+(ID=Load-768318999)      (ID=Bus-526723435)     
+(ID=Load-511429330)      (ID=Bus-511429321)     
+(ID=Load-513775521)      (ID=Bus-513775578)     
+(ID=Load-501676782)      (ID=8071129)           
+(ID=Load-501677341)      (ID=Bus-501677417)     
+(ID=Load-501674162)      (ID=Bus-501674223)     
+(ID=Load-501675952)      (ID=Bus-501675976)     
+(ID=Load-501675830)      (ID=Bus-501675875)     
+(ID=Load-526722503)      (ID=Bus-526722639)     
+(ID=Load-501676025)      (ID=8071159)           
+(ID=Load-501675269)      (ID=6465681)           
+(ID=Load-501677691)      (ID=8071181)           
+Weitere 2 Nachrichten werden nicht angezeigt (Nachrichtenanzahllimit: 50)...
+Netzaufbau beendet
+...Beginn der Berechnung....
+i    r              |δx|           α              ID                       
+1    1.2078e-001    2.2242e-001    1.0000e+000    (ID=48076475)            
+2    1.3128e-001    1.7856e-001    1.0000e+000    (ID=Area/Zone/Network)     
+3    1.8563e-002    8.0169e-002    1.0000e+000    (ID=Area/Zone/Network)     
+-> Grenzwerte überprüfen ...
+Keine Grenzwerte überschritten
+4    1.7038e-004    2.5452e-003    1.0000e+000    (ID=48076475)            
+Lastfluss konvergierte nach 4 Iterationen
+Netzverluste Wirkleistung:  214.017 kW   
+Netzverluste Blindleistung: 726.007 kvar 
+Ergebnisse zuweisen ...
+Overloaded Elements:
+(ID=8925442)           131.705 %     
+(ID=106941828)         117.763 %     
+(ID=65987792_Elem)     107.522 %     
+(ID=45569834)          105.026 %     
+(ID=8914358)           105.026 %     
+(ID=65991586_Elem)     102.294 %     
+Elemente mit Delta-Winkelverletzung:
+(ID=65987792_Elem)     2.932 °     
+(ID=65991586_Elem)     2.781 °     
+(ID=65992485_Elem)     2.662 °     
+(ID=65992108_Elem)     2.592 °     
+(ID=65992983_Elem)     2.562 °     
+(ID=66339699_Elem)     2.500 °     
+(ID=65990511_Elem)     2.488 °     
+(ID=65993697_Elem)     2.474 °     
+(ID=66338515_Elem)     2.457 °     
+(ID=65990990_Elem)     2.450 °     
+(ID=66337805_Elem)     2.416 °     
+(ID=66334256_Elem)     2.415 °     
+(ID=65986388_Elem)     2.370 °     
+(ID=65986880_Elem)     2.295 °     
+(ID=66336958_Elem)     2.106 °     
+(ID=66335282_Elem)     2.004 °     
+(ID=66317711_Elem)     2.003 °     
+Knoten mit Spannungsverletzung:
+(ID=6467047)           .400 kV     94.967 %     
+(ID=8932648-1)         .400 kV     94.967 %     
+(ID=6373199)           .400 kV     94.922 %     
+(ID=6466807)           .400 kV     94.906 %     
+(ID=70868669-1)        .400 kV     94.906 %     
+(ID=6373187)           .400 kV     94.845 %     
+(ID=6466957)           .400 kV     94.829 %     
+(ID=8583035)           .400 kV     94.820 %     
+(ID=6373191)           .400 kV     94.817 %     
+(ID=Bus-501679473)     .400 kV     94.803 %     
+(ID=106941834)         .400 kV     94.767 %     
+(ID=6373195)           .400 kV     94.756 %     
+(ID=Bus-501678791)     .400 kV     94.625 %     
+(ID=6373207)           .400 kV     94.619 %     
+(ID=Bus-501679333)     .400 kV     94.316 %     
+(ID=Bus-511429321)     .400 kV     93.978 %     
+(ID=6372921)           .400 kV     93.947 %     
+(ID=65459642)          .400 kV     93.947 %     
+(ID=92438301)          .400 kV     93.652 %     
+(ID=8581598)           .400 kV     93.632 %     
+(ID=45001391)          .400 kV     93.483 %     
+(ID=6451173)           .400 kV     93.366 %     
+(ID=45024419)          .400 kV     93.360 %     
+(ID=8580186)           .400 kV     93.352 %     
+(ID=6335259)           .400 kV     93.225 %     
+(ID=72470174)          .400 kV     92.655 %     
+Abgeschlossen
+Lastfluss beendet für Projekt: MN_1_Altstadt - Reduzierung
+Berechnung beendet am 12/31/2026 7:35:04 AM
+Lade Ergebnisse in den Plan
+Ergebnisse wurden geladen in 00:00:00.2244885
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Lastfluss für Projekt MN_1_Altstadt - Reduzierung/Szenario Base-Network um 12/31/2026 7:36:41 AM wird gestaret
+Alte Resultate werden gelöscht
+Lastfluss gestartet für Projekt: MN_1_Altstadt - Reduzierung Szenario: Base-Network und Betriebsdaten: Default
+Topologieerkennung gestartet ...
+Erw. Newton-Raphson
+Netzaufbau gestartet ...
+Area/Zone des Elements unterscheidet sich von seinem angeschlossenen Knoten. Area/Zone wird vom angeschlossenen Knoten übernommen.
+Element                  Knoten                 
+(ID=Load-533916108)      (ID=43794054)          
+(ID=Load-533901882)      (ID=Bus-533901914)     
+(ID=Load-527162182)      (ID=Bus-527782407)     
+(ID=Load-501674658)      (ID=Bus-501674694)     
+(ID=Load-501674006)      (ID=6464759)           
+(ID=Load-501679128)      (ID=Bus-501679157)     
+(ID=Load-501678866)      (ID=Bus-501678996)     
+(ID=Load-522492296)      (ID=Bus-522492695)     
+(ID=Load-501676185)      (ID=6465937)           
+(ID=Load-1799107198)     (ID=Bus-526726099)     
+(ID=Load-501679308)      (ID=Bus-501679333)     
+(ID=Load-501675619)      (ID=6465589)           
+(ID=Load-501677054)      (ID=6466571)           
+(ID=Load-516189793)      (ID=Bus-516189785)     
+(ID=Load-501677263)      (ID=Bus-501677286)     
+(ID=Load-501677183)      (ID=8925442-1)         
+(ID=Load-501674581)      (ID=Bus-501674617)     
+(ID=Load-210893812)      (ID=Bus-526724480)     
+(ID=Load-501676892)      (ID=Bus-501676929)     
+(ID=Load-501677590)      (ID=Bus-501677618)     
+(ID=Load-501679535)      (ID=6372861)           
+(ID=Load-501674468)      (ID=6465731)           
+(ID=Load-501679437)      (ID=Bus-501679473)     
+(ID=Load-510231254)      (ID=Bus-510231249)     
+(ID=Load-501674752)      (ID=Bus-501674772)     
+(ID=Load-524228835)      (ID=Bus-511429321)     
+(ID=Load-501677901)      (ID=Bus-501677926)     
+(ID=Load-501674315)      (ID=Bus-501674399)     
+(ID=Load-501673821)      (ID=8052258)           
+(ID=Load-519990036)      (ID=Bus-519990025)     
+(ID=Load-512034620)      (ID=Bus-512034604)     
+(ID=Load-1400329651)     (ID=6465725)           
+(ID=Load-624840305)      (ID=6465121)           
+(ID=Load-501675534)      (ID=6466013)           
+(ID=Load-501679230)      (ID=8932156-1)         
+(ID=Load-501675403)      (ID=93771633)          
+(ID=Load-501676332)      (ID=6466199)           
+(ID=Load-768318999)      (ID=Bus-526723435)     
+(ID=Load-511429330)      (ID=Bus-511429321)     
+(ID=Load-513775521)      (ID=Bus-513775578)     
+(ID=Load-501676782)      (ID=8071129)           
+(ID=Load-501677341)      (ID=Bus-501677417)     
+(ID=Load-501674162)      (ID=Bus-501674223)     
+(ID=Load-501675952)      (ID=Bus-501675976)     
+(ID=Load-501675830)      (ID=Bus-501675875)     
+(ID=Load-526722503)      (ID=Bus-526722639)     
+(ID=Load-501676025)      (ID=8071159)           
+(ID=Load-501675269)      (ID=6465681)           
+(ID=Load-501677691)      (ID=8071181)           
+Weitere 2 Nachrichten werden nicht angezeigt (Nachrichtenanzahllimit: 50)...
+Netzaufbau beendet
+...Beginn der Berechnung....
+i    r              |δx|           α              ID                       
+1    1.2078e-001    2.2237e-001    1.0000e+000    (ID=48076475)            
+2    1.3128e-001    1.7866e-001    1.0000e+000    (ID=Area/Zone/Network)     
+3    1.8553e-002    8.0267e-002    1.0000e+000    (ID=Area/Zone/Network)     
+-> Grenzwerte überprüfen ...
+Keine Grenzwerte überschritten
+4    1.7157e-004    2.5673e-003    1.0000e+000    (ID=48076475)            
+Lastfluss konvergierte nach 4 Iterationen
+Netzverluste Wirkleistung:  213.985 kW   
+Netzverluste Blindleistung: 727.825 kvar 
+Ergebnisse zuweisen ...
+Overloaded Elements:
+(ID=8925442)           131.702 %     
+(ID=106941828)         117.774 %     
+(ID=65987792_Elem)     107.511 %     
+(ID=45569834)          105.356 %     
+(ID=8914358)           105.356 %     
+(ID=65991586_Elem)     102.415 %     
+Elemente mit Delta-Winkelverletzung:
+(ID=65987792_Elem)     2.933 °     
+(ID=65991586_Elem)     2.787 °     
+(ID=65992485_Elem)     2.667 °     
+(ID=65992108_Elem)     2.614 °     
+(ID=65992983_Elem)     2.593 °     
+(ID=66339699_Elem)     2.516        
+(ID=65990511_Elem)     2.493 °     
+(ID=65993697_Elem)     2.479 °     
+(ID=66338515_Elem)     2.476 °     
+(ID=66337805_Elem)     2.467 °     
+(ID=65990990_Elem)     2.453 °     
+(ID=66334256_Elem)     2.431 °     
+(ID=65986388_Elem)     2.370 °     
+(ID=65986880_Elem)     2.296 °     
+(ID=66336958_Elem)     2.114 °     
+(ID=66335282_Elem)     2.009 °     
+(ID=66317711_Elem)     2.005 °     
+Knoten mit Spannungsverletzung:
+(ID=6467047)           .400 kV     94.969 %     
+(ID=8932648-1)         .400 kV     94.969 %     
+(ID=6373199)           .400 kV     94.924 %     
+(ID=6466807)           .400 kV     94.908 %     
+(ID=70868669-1)        .400 kV     94.908 %     
+(ID=6373187)           .400 kV     94.847 %     
+(ID=6466957)           .400 kV     94.831 %     
+(ID=8583035)           .400 kV     94.821 %     
+(ID=6373191)           .400 kV     94.819 %     
+(ID=Bus-501679473)     .400 kV     94.804 %     
+(ID=106941834)         .400 kV     94.759 %     
+(ID=6373195)           .400 kV     94.758 %     
+(ID=Bus-501678791)     .400 kV     94.627 %     
+(ID=6373207)           .400 kV     94.621 %     
+(ID=Bus-501679333)     .400 kV     94.317 %     
+(ID=Bus-511429321)     .400 kV     93.980 %     
+(ID=6372921)           .400 kV     93.949 %     
+(ID=65459642)          .400 kV     93.949 %     
+(ID=92438301)          .400 kV     93.654 %     
+(ID=8581598)           .400 kV     93.634 %     
+(ID=45001391)          .400 kV     93.485 %     
+(ID=6451173)           .400 kV     93.368 %     
+(ID=45024419)          .400 kV     93.362 %     
+(ID=8580186)           .400 kV     93.354 %     
+(ID=6335259)           .400 kV     93.228 %     
+(ID=72470174)          .400 kV     92.657 %     
+Abgeschlossen
+Lastfluss beendet für Projekt: MN_1_Altstadt - Reduzierung
+Berechnung beendet am 12/31/2026 7:36:41 AM
+Lade Ergebnisse in den Plan
+Ergebnisse wurden geladen in 00:00:00.2271873
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Lastfluss für Projekt MN_1_Altstadt - Reduzierung/Szenario Base-Network um 12/31/2026 7:38:33 AM wird gestaret
+Alte Resultate werden gelöscht
+Lastfluss gestartet für Projekt: MN_1_Altstadt - Reduzierung Szenario: Base-Network und Betriebsdaten: Default
+Topologieerkennung gestartet ...
+Erw. Newton-Raphson
+Netzaufbau gestartet ...
+Area/Zone des Elements unterscheidet sich von seinem angeschlossenen Knoten. Area/Zone wird vom angeschlossenen Knoten übernommen.
+Element                  Knoten                 
+(ID=Load-533916108)      (ID=43794054)          
+(ID=Load-533901882)      (ID=Bus-533901914)     
+(ID=Load-527162182)      (ID=Bus-527782407)     
+(ID=Load-501674658)      (ID=Bus-501674694)     
+(ID=Load-501674006)      (ID=6464759)           
+(ID=Load-501679128)      (ID=Bus-501679157)     
+(ID=Load-501678866)      (ID=Bus-501678996)     
+(ID=Load-522492296)      (ID=Bus-522492695)     
+(ID=Load-501676185)      (ID=6465937)           
+(ID=Load-1799107198)     (ID=Bus-526726099)     
+(ID=Load-501679308)      (ID=Bus-501679333)     
+(ID=Load-501675619)      (ID=6465589)           
+(ID=Load-501677054)      (ID=6466571)           
+(ID=Load-516189793)      (ID=Bus-516189785)     
+(ID=Load-501677263)      (ID=Bus-501677286)     
+(ID=Load-501677183)      (ID=8925442-1)         
+(ID=Load-501674581)      (ID=Bus-501674617)     
+(ID=Load-210893812)      (ID=Bus-526724480)     
+(ID=Load-501676892)      (ID=Bus-501676929)     
+(ID=Load-501677590)      (ID=Bus-501677618)     
+(ID=Load-501679535)      (ID=6372861)           
+(ID=Load-501674468)      (ID=6465731)           
+(ID=Load-501679437)      (ID=Bus-501679473)     
+(ID=Load-510231254)      (ID=Bus-510231249)     
+(ID=Load-501674752)      (ID=Bus-501674772)     
+(ID=Load-524228835)      (ID=Bus-511429321)     
+(ID=Load-501677901)      (ID=Bus-501677926)     
+(ID=Load-501674315)      (ID=Bus-501674399)     
+(ID=Load-501673821)      (ID=8052258)           
+(ID=Load-519990036)      (ID=Bus-519990025)     
+(ID=Load-512034620)      (ID=Bus-512034604)     
+(ID=Load-1400329651)     (ID=6465725)           
+(ID=Load-624840305)      (ID=6465121)           
+(ID=Load-501675534)      (ID=6466013)           
+(ID=Load-501679230)      (ID=8932156-1)         
+(ID=Load-501675403)      (ID=93771633)          
+(ID=Load-501676332)      (ID=6466199)           
+(ID=Load-768318999)      (ID=Bus-526723435)     
+(ID=Load-511429330)      (ID=Bus-511429321)     
+(ID=Load-513775521)      (ID=Bus-513775578)     
+(ID=Load-501676782)      (ID=8071129)           
+(ID=Load-501677341)      (ID=Bus-501677417)     
+(ID=Load-501674162)      (ID=Bus-501674223)     
+(ID=Load-501675952)      (ID=Bus-501675976)     
+(ID=Load-501675830)      (ID=Bus-501675875)     
+(ID=Load-526722503)      (ID=Bus-526722639)     
+(ID=Load-501676025)      (ID=8071159)           
+(ID=Load-501675269)      (ID=6465681)           
+(ID=Load-501677691)      (ID=8071181)           
+Weitere 2 Nachrichten werden nicht angezeigt (Nachrichtenanzahllimit: 50)...
+Netzaufbau beendet
+...Beginn der Berechnung....
+i    r              |δx|           α              ID                       
+1    1.2078e-001    2.2239e-001    1.0000e+000    (ID=48076475)            
+2    1.3128e-001    1.7905e-001    1.0000e+000    (ID=Area/Zone/Network)     
+3    1.8529e-002    8.0635e-002    1.0000e+000    (ID=Area/Zone/Network)     
+-> Grenzwerte überprüfen ...
+Keine Grenzwerte überschritten
+4    1.7288e-004    2.5908e-003    1.0000e+000    (ID=48076475)            
+Lastfluss konvergierte nach 4 Iterationen
+Netzverluste Wirkleistung:  214.094 kW   
+Netzverluste Blindleistung: 730.753 kvar 
+Ergebnisse zuweisen ...
+Overloaded Elements:
+(ID=8925442)           131.706 %     
+(ID=106941828)         117.769 %     
+(ID=65987792_Elem)     107.912 %     
+(ID=45569834)          105.346 %     
+(ID=8914358)           105.346 %     
+(ID=65991586_Elem)     101.563 %     
+Elemente mit Delta-Winkelverletzung:
+(ID=65987792_Elem)     2.950 °     
+(ID=65991586_Elem)     2.809 °     
+(ID=65992485_Elem)     2.675 °     
+(ID=65992108_Elem)     2.624 °     
+(ID=65992983_Elem)     2.601 °     
+(ID=66339699_Elem)     2.531 °     
+(ID=65993697_Elem)     2.527 °     
+(ID=65990511_Elem)     2.525 °     
+(ID=65990990_Elem)     2.507 °     
+(ID=66338515_Elem)     2.480 °     
+(ID=66337805_Elem)     2.471 °     
+(ID=66334256_Elem)     2.434 °     
+(ID=65986388_Elem)     2.389 °     
+(ID=65986880_Elem)     2.312 °     
+(ID=66336958_Elem)     2.120 °     
+(ID=66335282_Elem)     2.012 °     
+(ID=66317711_Elem)     2.008 °     
+Knoten mit Spannungsverletzung:
+(ID=6467047)           .400 kV     94.967 %     
+(ID=8932648-1)         .400 kV     94.967 %     
+(ID=6373199)           .400 kV     94.921 %     
+(ID=70868669-1)        .400 kV     94.903 %     
+(ID=6466807)           .400 kV     94.903 %     
+(ID=6373187)           .400 kV     94.845 %     
+(ID=6466957)           .400 kV     94.828 %     
+(ID=8583035)           .400 kV     94.819 %     
+(ID=6373191)           .400 kV     94.817 %     
+(ID=Bus-501679473)     .400 kV     94.800 %     
+(ID=106941834)         .400 kV     94.763 %     
+(ID=6373195)           .400 kV     94.756 %     
+(ID=Bus-501678791)     .400 kV     94.625 %     
+(ID=6373207)           .400 kV     94.618 %     
+(ID=Bus-501679333)     .400 kV     94.317 %     
+(ID=Bus-511429321)     .400 kV     93.979 %     
+(ID=6372921)           .400 kV     93.948 %     
+(ID=65459642)          .400 kV     93.948 %     
+(ID=92438301)          .400 kV     93.650 %     
+(ID=8581598)           .400 kV     93.631 %     
+(ID=45001391)          .400 kV     93.483 %     
+(ID=6451173)           .400 kV     93.365 %     
+(ID=45024419)          .400 kV     93.359 %     
+(ID=8580186)           .400 kV     93.351 %     
+(ID=6335259)           .400 kV     93.224 %     
+(ID=72470174)          .400 kV     92.654 %     
+Abgeschlossen
+Lastfluss beendet für Projekt: MN_1_Altstadt - Reduzierung
+Berechnung beendet am 12/31/2026 7:38:34 AM
+Lade Ergebnisse in den Plan
+Ergebnisse wurden geladen in 00:00:00.2554324
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Variante Ausfall Strecke 1617 geöffnet
+Projekt wurde mit einer Version 10.9.9.4 von NEPLAN gespeichert.
+Finished loading project MN_1_Altstadt - Reduzierung in 0,861 sec
+Aufbau des Plans begonnen...
+Elemente/ Knoten zum Plan hinzugefügt...
+Verbindungen/ Leitungen zum Plan hinzugefügt...
+Schutzgeräte/Messgeräte/Trenner,... zum Plan hinzugefügt...
+Hilfsgrafiken zum Plan hinzugefügt...
+Plan aufgebaut...
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 1
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 1
+Variante Base-Network geöffnet
+Projekt wurde mit einer Version 10.9.9.4 von NEPLAN gespeichert.
+Finished loading project MN_1_Altstadt - Reduzierung in 0,515 sec
+Aufbau des Plans begonnen...
+Elemente/ Knoten zum Plan hinzugefügt...
+Verbindungen/ Leitungen zum Plan hinzugefügt...
+Schutzgeräte/Messgeräte/Trenner,... zum Plan hinzugefügt...
+Hilfsgrafiken zum Plan hinzugefügt...
+Plan aufgebaut...
+Lastfluss für Projekt MN_1_Altstadt - Reduzierung/Szenario Base-Network um 12/31/2026 8:38:41 AM wird gestaret
+Alte Resultate werden gelöscht
+Lastfluss gestartet für Projekt: MN_1_Altstadt - Reduzierung Szenario: Base-Network und Betriebsdaten: Default
+Topologieerkennung gestartet ...
+Erw. Newton-Raphson
+Netzaufbau gestartet ...
+Area/Zone des Elements unterscheidet sich von seinem angeschlossenen Knoten. Area/Zone wird vom angeschlossenen Knoten übernommen.
+Element                  Knoten                 
+(ID=Load-533916108)      (ID=43794054)          
+(ID=Load-533901882)      (ID=Bus-533901914)     
+(ID=Load-527162182)      (ID=Bus-527782407)     
+(ID=Load-501674658)      (ID=Bus-501674694)     
+(ID=Load-501674006)      (ID=6464759)           
+(ID=Load-501679128)      (ID=Bus-501679157)     
+(ID=Load-501678866)      (ID=Bus-501678996)     
+(ID=Load-522492296)      (ID=Bus-522492695)     
+(ID=Load-501676185)      (ID=6465937)           
+(ID=Load-1799107198)     (ID=Bus-526726099)     
+(ID=Load-501679308)      (ID=Bus-501679333)     
+(ID=Load-501675619)      (ID=6465589)           
+(ID=Load-501677054)      (ID=6466571)           
+(ID=Load-516189793)      (ID=Bus-516189785)     
+(ID=Load-501677263)      (ID=Bus-501677286)     
+(ID=Load-501677183)      (ID=8925442-1)         
+(ID=Load-501674581)      (ID=Bus-501674617)     
+(ID=Load-210893812)      (ID=Bus-526724480)     
+(ID=Load-501676892)      (ID=Bus-501676929)     
+(ID=Load-501677590)      (ID=Bus-501677618)     
+(ID=Load-501679535)      (ID=6372861)           
+(ID=Load-501674468)      (ID=6465731)           
+(ID=Load-501679437)      (ID=Bus-501679473)     
+(ID=Load-510231254)      (ID=Bus-510231249)     
+(ID=Load-501674752)      (ID=Bus-501674772)     
+(ID=Load-524228835)      (ID=Bus-511429321)     
+(ID=Load-501677901)      (ID=Bus-501677926)     
+(ID=Load-501674315)      (ID=Bus-501674399)     
+(ID=Load-501673821)      (ID=8052258)           
+(ID=Load-519990036)      (ID=Bus-519990025)     
+(ID=Load-512034620)      (ID=Bus-512034604)     
+(ID=Load-1400329651)     (ID=6465725)           
+(ID=Load-624840305)      (ID=6465121)           
+(ID=Load-501675534)      (ID=6466013)           
+(ID=Load-501679230)      (ID=8932156-1)         
+(ID=Load-501675403)      (ID=93771633)          
+(ID=Load-501676332)      (ID=6466199)           
+(ID=Load-768318999)      (ID=Bus-526723435)     
+(ID=Load-511429330)      (ID=Bus-511429321)     
+(ID=Load-513775521)      (ID=Bus-513775578)     
+(ID=Load-501676782)      (ID=8071129)           
+(ID=Load-501677341)      (ID=Bus-501677417)     
+(ID=Load-501674162)      (ID=Bus-501674223)     
+(ID=Load-501675952)      (ID=Bus-501675976)     
+(ID=Load-501675830)      (ID=Bus-501675875)     
+(ID=Load-526722503)      (ID=Bus-526722639)     
+(ID=Load-501676025)      (ID=8071159)           
+(ID=Load-501675269)      (ID=6465681)           
+(ID=Load-501677691)      (ID=8071181)           
+Weitere 2 Nachrichten werden nicht angezeigt (Nachrichtenanzahllimit: 50)...
+Netzaufbau beendet
+...Beginn der Berechnung....
+i    r              |δx|           α              ID                       
+1    1.2078e-001    2.2239e-001    1.0000e+000    (ID=48076475)            
+2    1.3128e-001    1.7905e-001    1.0000e+000    (ID=Area/Zone/Network)     
+3    1.8529e-002    8.0635e-002    1.0000e+000    (ID=Area/Zone/Network)     
+-> Grenzwerte überprüfen ...
+Keine Grenzwerte überschritten
+4    1.7288e-004    2.5908e-003    1.0000e+000    (ID=48076475)            
+Lastfluss konvergierte nach 4 Iterationen
+Netzverluste Wirkleistung:  214.094 kW   
+Netzverluste Blindleistung: 730.753 kvar 
+Ergebnisse zuweisen ...
+Overloaded Elements:
+(ID=8925442)           131.706 %     
+(ID=106941828)         117.769 %     
+(ID=65987792_Elem)     107.912 %     
+(ID=45569834)          105.346 %     
+(ID=8914358)           105.346 %     
+(ID=65991586_Elem)     101.563 %     
+Elemente mit Delta-Winkelverletzung:
+(ID=65987792_Elem)     2.950 °     
+(ID=65991586_Elem)     2.809 °     
+(ID=65992485_Elem)     2.675 °     
+(ID=65992108_Elem)     2.624 °     
+(ID=65992983_Elem)     2.601 °     
+(ID=66339699_Elem)     2.531 °     
+(ID=65993697_Elem)     2.527 °     
+(ID=65990511_Elem)     2.525 °     
+(ID=65990990_Elem)     2.507 °     
+(ID=66338515_Elem)     2.480 °     
+(ID=66337805_Elem)     2.471 °     
+(ID=66334256_Elem)     2.434 °     
+(ID=65986388_Elem)     2.389 °     
+(ID=65986880_Elem)     2.312 °     
+(ID=66336958_Elem)     2.120 °     
+(ID=66335282_Elem)     2.012 °     
+(ID=66317711_Elem)     2.008 °     
+Knoten mit Spannungsverletzung:
+(ID=6467047)           .400 kV     94.967 %     
+(ID=8932648-1)         .400 kV     94.967 %     
+(ID=6373199)           .400 kV     94.921 %     
+(ID=70868669-1)        .400 kV     94.903 %     
+(ID=6466807)           .400 kV     94.903 %     
+(ID=6373187)           .400 kV     94.845 %     
+(ID=6466957)           .400 kV     94.828 %     
+(ID=8583035)           .400 kV     94.819 %     
+(ID=6373191)           .400 kV     94.817 %     
+(ID=Bus-501679473)     .400 kV     94.800 %     
+(ID=106941834)         .400 kV     94.763 %     
+(ID=6373195)           .400 kV     94.756 %     
+(ID=Bus-501678791)     .400 kV     94.625 %     
+(ID=6373207)           .400 kV     94.618 %     
+(ID=Bus-501679333)     .400 kV     94.317 %     
+(ID=Bus-511429321)     .400 kV     93.979 %     
+(ID=6372921)           .400 kV     93.948 %     
+(ID=65459642)          .400 kV     93.948 %     
+(ID=92438301)          .400 kV     93.650 %     
+(ID=8581598)           .400 kV     93.631 %     
+(ID=45001391)          .400 kV     93.483 %     
+(ID=6451173)           .400 kV     93.365 %     
+(ID=45024419)          .400 kV     93.359 %     
+(ID=8580186)           .400 kV     93.351 %     
+(ID=6335259)           .400 kV     93.224 %     
+(ID=72470174)          .400 kV     92.654 %     
+Abgeschlossen
+Lastfluss beendet für Projekt: MN_1_Altstadt - Reduzierung
+Berechnung beendet am 12/31/2026 8:38:45 AM
+Lade Ergebnisse in den Plan
+Ergebnisse wurden geladen in 00:00:00.2639978
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Variante Ausfall Strecke 1619 geöffnet
+Projekt wurde mit einer Version 10.9.9.4 von NEPLAN gespeichert.
+Finished loading project MN_1_Altstadt - Reduzierung in 1,2 sec
+Aufbau des Plans begonnen...
+Elemente/ Knoten zum Plan hinzugefügt...
+Verbindungen/ Leitungen zum Plan hinzugefügt...
+Schutzgeräte/Messgeräte/Trenner,... zum Plan hinzugefügt...
+Hilfsgrafiken zum Plan hinzugefügt...
+Plan aufgebaut...
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 2
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Variante Base-Network geöffnet
+Projekt wurde mit einer Version 10.9.9.4 von NEPLAN gespeichert.
+Finished loading project MN_1_Altstadt - Reduzierung in 0,536 sec
+Aufbau des Plans begonnen...
+Elemente/ Knoten zum Plan hinzugefügt...
+Verbindungen/ Leitungen zum Plan hinzugefügt...
+Schutzgeräte/Messgeräte/Trenner,... zum Plan hinzugefügt...
+Hilfsgrafiken zum Plan hinzugefügt...
+Plan aufgebaut...
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 9
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Lastfluss für Projekt MN_1_Altstadt - Reduzierung/Szenario Base-Network um 12/31/2026 10:49:17 AM wird gestaret
+Alte Resultate werden gelöscht
+Lastfluss gestartet für Projekt: MN_1_Altstadt - Reduzierung Szenario: Base-Network und Betriebsdaten: Default
+Topologieerkennung gestartet ...
+Erw. Newton-Raphson
+Netzaufbau gestartet ...
+Area/Zone des Elements unterscheidet sich von seinem angeschlossenen Knoten. Area/Zone wird vom angeschlossenen Knoten übernommen.
+Element                  Knoten                 
+(ID=Load-533916108)      (ID=43794054)          
+(ID=Load-533901882)      (ID=Bus-533901914)     
+(ID=Load-527162182)      (ID=Bus-527782407)     
+(ID=Load-501674658)      (ID=Bus-501674694)     
+(ID=Load-501674006)      (ID=6464759)           
+(ID=Load-501679128)      (ID=Bus-501679157)     
+(ID=Load-501678866)      (ID=Bus-501678996)     
+(ID=Load-522492296)      (ID=Bus-522492695)     
+(ID=Load-501676185)      (ID=6465937)           
+(ID=Load-1799107198)     (ID=Bus-526726099)     
+(ID=Load-501679308)      (ID=Bus-501679333)     
+(ID=Load-501675619)      (ID=6465589)           
+(ID=Load-501677054)      (ID=6466571)           
+(ID=Load-516189793)      (ID=Bus-516189785)     
+(ID=Load-501677263)      (ID=Bus-501677286)     
+(ID=Load-501677183)      (ID=8925442-1)         
+(ID=Load-501674581)      (ID=Bus-501674617)     
+(ID=Load-210893812)      (ID=Bus-526724480)     
+(ID=Load-501676892)      (ID=Bus-501676929)     
+(ID=Load-501677590)      (ID=Bus-501677618)     
+(ID=Load-501679535)      (ID=6372861)           
+(ID=Load-501674468)      (ID=6465731)           
+(ID=Load-501679437)      (ID=Bus-501679473)     
+(ID=Load-510231254)      (ID=Bus-510231249)     
+(ID=Load-501674752)      (ID=Bus-501674772)     
+(ID=Load-524228835)      (ID=Bus-511429321)     
+(ID=Load-501677901)      (ID=Bus-501677926)     
+(ID=Load-501674315)      (ID=Bus-501674399)     
+(ID=Load-501673821)      (ID=8052258)           
+(ID=Load-519990036)      (ID=Bus-519990025)     
+(ID=Load-512034620)      (ID=Bus-512034604)     
+(ID=Load-1400329651)     (ID=6465725)           
+(ID=Load-624840305)      (ID=6465121)           
+(ID=Load-501675534)      (ID=6466013)           
+(ID=Load-501679230)      (ID=8932156-1)         
+(ID=Load-501675403)      (ID=93771633)          
+(ID=Load-501676332)      (ID=6466199)           
+(ID=Load-768318999)      (ID=Bus-526723435)     
+(ID=Load-511429330)      (ID=Bus-511429321)     
+(ID=Load-513775521)      (ID=Bus-513775578)     
+(ID=Load-501676782)      (ID=8071129)           
+(ID=Load-501677341)      (ID=Bus-501677417)     
+(ID=Load-501674162)      (ID=Bus-501674223)     
+(ID=Load-501675952)      (ID=Bus-501675976)     
+(ID=Load-501675830)      (ID=Bus-501675875)     
+(ID=Load-526722503)      (ID=Bus-526722639)     
+(ID=Load-501676025)      (ID=8071159)           
+(ID=Load-501675269)      (ID=6465681)           
+(ID=Load-501677691)      (ID=8071181)           
+Weitere 2 Nachrichten werden nicht angezeigt (Nachrichtenanzahllimit: 50)...
+Netzaufbau beendet
+...Beginn der Berechnung....
+i    r              |δx|           α              ID                       
+1    1.2078e-001    2.2239e-001    1.0000e+000    (ID=48076475)            
+2    1.3128e-001    1.7905e-001    1.0000e+000    (ID=Area/Zone/Network)     
+3    1.8529e-002    8.0635e-002    1.0000e+000    (ID=Area/Zone/Network)     
+-> Grenzwerte überprüfen ...
+Keine Grenzwerte überschritten
+4    1.7288e-004    2.5908e-003    1.0000e+000    (ID=48076475)            
+Lastfluss konvergierte nach 4 Iterationen
+Netzverluste Wirkleistung:  214.094 kW   
+Netzverluste Blindleistung: 730.753 kvar 
+Ergebnisse zuweisen ...
+Overloaded Elements:
+(ID=8925442)            131.706 %     
+(ID=106941828)          117.769 %     
+(ID=Spiegelstr. 10)     107.912 %     
+(ID=45569834)           105.346 %     
+(ID=8914358)            105.346 %     
+(ID=Obernstr. 23)       101.563 %     
+Elemente mit Delta-Winkelverletzung:
+(ID=Spiegelstr. 10)              2.950 °     
+(ID=Obernstr. 23)                2.809 °     
+(ID=Klasingstr. 19)              2.675 °     
+(ID=Alter Markt 1)               2.624 °     
+(ID=Altstädter Kirchstr. 14)     2.601 °     
+(ID=Steinstr.)                   2.531 °     
+(ID=Am Bach 12)                  2.527 °     
+(ID=Siekerwall geg 7)            2.525 °     
+(ID=Neustädter Str. 17)          2.507 °     
+(ID=Renteistr. 8)                2.480 °     
+(ID=Hagenbruchstr. 5)            2.471 °     
+(ID=Ritterstr. 23)               2.434 °     
+(ID=Kreuzstr. 35)                2.389 °     
+(ID=Nebelswall 1)                2.312 °     
+(ID=Goldstr. 22)                 2.120 °     
+(ID=Mauerstr. 34)                2.012 °     
+(ID=A.-Bozi-Str. 14)             2.008 °     
+Knoten mit Spannungsverletzung:
+(ID=6467047)           .400 kV     94.967 %     
+(ID=8932648-1)         .400 kV     94.967 %     
+(ID=6373199)           .400 kV     94.921 %     
+(ID=70868669-1)        .400 kV     94.903 %     
+(ID=6466807)           .400 kV     94.903 %     
+(ID=6373187)           .400 kV     94.845 %     
+(ID=6466957)           .400 kV     94.828 %     
+(ID=8583035)           .400 kV     94.819 %     
+(ID=6373191)           .400 kV     94.817 %     
+(ID=Bus-501679473)     .400 kV     94.800 %     
+(ID=106941834)         .400 kV     94.763 %     
+(ID=6373195)           .400 kV     94.756 %     
+(ID=Bus-501678791)     .400 kV     94.625 %     
+(ID=6373207)           .400 kV     94.618 %     
+(ID=Bus-501679333)     .400 kV     94.317 %     
+(ID=Bus-511429321)     .400 kV     93.979 %     
+(ID=6372921)           .400 kV     93.948 %     
+(ID=65459642)          .400 kV     93.948 %     
+(ID=92438301)          .400 kV     93.650 %     
+(ID=8581598)           .400 kV     93.631 %     
+(ID=45001391)          .400 kV     93.483 %     
+(ID=6451173)           .400 kV     93.365 %     
+(ID=45024419)          .400 kV     93.359 %     
+(ID=8580186)           .400 kV     93.351 %     
+(ID=6335259)           .400 kV     93.224 %     
+(ID=72470174)          .400 kV     92.654 %     
+Abgeschlossen
+Lastfluss beendet für Projekt: MN_1_Altstadt - Reduzierung
+Berechnung beendet am 12/31/2026 10:49:18 AM
+Lade Ergebnisse in den Plan
+Ergebnisse wurden geladen in 00:00:00.2641752
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Variante Ausfall Strecke 1611 geöffnet
+Projekt wurde mit einer Version 10.9.9.4 von NEPLAN gespeichert.
+Finished loading project MN_1_Altstadt - Reduzierung in 1,06 sec
+Aufbau des Plans begonnen...
+Elemente/ Knoten zum Plan hinzugefügt...
+Verbindungen/ Leitungen zum Plan hinzugefügt...
+Schutzgeräte/Messgeräte/Trenner,... zum Plan hinzugefügt...
+Hilfsgrafiken zum Plan hinzugefügt...
+Plan aufgebaut...
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Variante Ausfall Strecke 1611 geöffnet
+Projekt wurde mit einer Version 10.9.9.4 von NEPLAN gespeichert.
+Finished loading project MN_1_Altstadt - Reduzierung in 0,872 sec
+Aufbau des Plans begonnen...
+Elemente/ Knoten zum Plan hinzugefügt...
+Verbindungen/ Leitungen zum Plan hinzugefügt...
+Schutzgeräte/Messgeräte/Trenner,... zum Plan hinzugefügt...
+Hilfsgrafiken zum Plan hinzugefügt...
+Plan aufgebaut...
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Variante Ausfall Strecke 1619 geöffnet
+Projekt wurde mit einer Version 10.9.9.4 von NEPLAN gespeichert.
+Finished loading project MN_1_Altstadt - Reduzierung in 0,796 sec
+Aufbau des Plans begonnen...
+Elemente/ Knoten zum Plan hinzugefügt...
+Verbindungen/ Leitungen zum Plan hinzugefügt...
+Schutzgeräte/Messgeräte/Trenner,... zum Plan hinzugefügt...
+Hilfsgrafiken zum Plan hinzugefügt...
+Plan aufgebaut...
+Lastfluss für Projekt MN_1_Altstadt - Reduzierung/Szenario Base-Network um 12/31/2026 12:14:41 PM wird gestaret
+Alte Resultate werden gelöscht
+Lastfluss gestartet für Projekt: MN_1_Altstadt - Reduzierung Szenario: Base-Network und Betriebsdaten: Default
+Topologieerkennung gestartet ...
+Erw. Newton-Raphson
+Netzaufbau gestartet ...
+Area/Zone des Elements unterscheidet sich von seinem angeschlossenen Knoten. Area/Zone wird vom angeschlossenen Knoten übernommen.
+Element                  Knoten                 
+(ID=Load-533916108)      (ID=43794054)          
+(ID=Load-533901882)      (ID=Bus-533901914)     
+(ID=Load-533924181)      (ID=Bus-534320062)     
+(ID=Load-527162182)      (ID=Bus-527782407)     
+(ID=Load-501674658)      (ID=Bus-501674694)     
+(ID=Load-501674006)      (ID=6464759)           
+(ID=Load-501679128)      (ID=Bus-501679157)     
+(ID=Load-501678866)      (ID=Bus-501678996)     
+(ID=Load-522492296)      (ID=Bus-522492695)     
+(ID=Load-501676185)      (ID=6465937)           
+(ID=Load-1799107198)     (ID=Bus-526726099)     
+(ID=Load-501679308)      (ID=Bus-501679333)     
+(ID=Load-501675619)      (ID=6465589)           
+(ID=Load-501677054)      (ID=6466571)           
+(ID=Load-516189793)      (ID=Bus-516189785)     
+(ID=Load-501677263)      (ID=Bus-501677286)     
+(ID=Load-501677183)      (ID=8925442-1)         
+(ID=Load-501674581)      (ID=Bus-501674617)     
+(ID=Load-210893812)      (ID=Bus-526724480)     
+(ID=Load-501676892)      (ID=Bus-501676929)     
+(ID=Load-501677590)      (ID=Bus-501677618)     
+(ID=Load-501679535)      (ID=6372861)           
+(ID=Load-501674468)      (ID=6465731)           
+(ID=Load-501679437)      (ID=Bus-501679473)     
+(ID=Load-510231254)      (ID=Bus-510231249)     
+(ID=Load-501674752)      (ID=Bus-501674772)     
+(ID=Load-524228835)      (ID=Bus-511429321)     
+(ID=Load-501677901)      (ID=Bus-501677926)     
+(ID=Load-501674315)      (ID=Bus-501674399)     
+(ID=Load-501673821)      (ID=8052258)           
+(ID=Load-519990036)      (ID=Bus-519990025)     
+(ID=Load-1400329651)     (ID=6465725)           
+(ID=Load-624840305)      (ID=6465121)           
+(ID=Load-501675534)      (ID=6466013)           
+(ID=Load-501679230)      (ID=8932156-1)         
+(ID=Load-501675403)      (ID=93771633)          
+(ID=Load-501676332)      (ID=6466199)           
+(ID=Load-768318999)      (ID=Bus-526723435)     
+(ID=Load-511429330)      (ID=Bus-511429321)     
+(ID=Load-513775521)      (ID=Bus-513775578)     
+(ID=Load-501676782)      (ID=8071129)           
+(ID=Load-501677341)      (ID=Bus-501677417)     
+(ID=Load-510231177)      (ID=Bus-510231133)     
+(ID=Load-501674162)      (ID=Bus-501674223)     
+(ID=Load-501675952)      (ID=Bus-501675976)     
+(ID=Load-501675830)      (ID=Bus-501675875)     
+(ID=Load-526722503)      (ID=Bus-526722639)     
+(ID=Load-501676025)      (ID=8071159)           
+(ID=Load-501675269)      (ID=6465681)           
+Weitere 3 Nachrichten werden nicht angezeigt (Nachrichtenanzahllimit: 50)...
+Netzaufbau beendet
+...Beginn der Berechnung....
+i    r              |δx|           α              ID                       
+1    1.2078e-001    2.2239e-001    1.0000e+000    (ID=48076475)            
+2    1.3128e-001    1.7905e-001    1.0000e+000    (ID=Area/Zone/Network)     
+3    1.8529e-002    8.0635e-002    1.0000e+000    (ID=Area/Zone/Network)     
+-> Grenzwerte überprüfen ...
+Keine Grenzwerte überschritten
+4    1.7288e-004    2.5908e-003    1.0000e+000    (ID=48076475)            
+Lastfluss konvergierte nach 4 Iterationen
+Netzverluste Wirkleistung:  214.094 kW   
+Netzverluste Blindleistung: 730.753 kvar 
+Ergebnisse zuweisen ...
+Overloaded Elements:
+(ID=8925442)            131.706 %     
+(ID=106941828)          117.769 %     
+(ID=Spiegelstr. 10)     107.912 %     
+(ID=45569834)           105.345 %     
+(ID=8914358)            105.345 %     
+(ID=Obernstr. 23)       101.563 %     
+Elemente mit Delta-Winkelverletzung:
+(ID=Spiegelstr. 10)              2.950 °     
+(ID=Obernstr. 23)                2.809 °     
+(ID=Klasingstr. 19)              2.675 °     
+(ID=Alter Markt 1)               2.624 °     
+(ID=Altstädter Kirchstr. 14)     2.601 °     
+(ID=Steinstr.)                   2.531 °     
+(ID=Am Bach 12)                  2.527 °     
+(ID=Siekerwall geg 7)            2.525 °     
+(ID=Neustädter Str. 17)          2.507 °     
+(ID=Renteistr. 8)                2.480 °     
+(ID=Hagenbruchstr. 5)            2.471 °     
+(ID=Ritterstr. 23)               2.434 °     
+(ID=Kreuzstr. 35)                2.389 °     
+(ID=Nebelswall 1)                2.312 °     
+(ID=Goldstr. 22)                 2.120 °     
+(ID=Mauerstr. 34)                2.012 °     
+(ID=A.-Bozi-Str. 14)             2.008 °     
+Knoten mit Spannungsverletzung:
+(ID=6467047)           .400 kV     94.967 %     
+(ID=8932648-1)         .400 kV     94.967 %     
+(ID=6373199)           .400 kV     94.921 %     
+(ID=6466807)           .400 kV     94.903 %     
+(ID=70868669-1)        .400 kV     94.903 %     
+(ID=6373187)           .400 kV     94.845 %     
+(ID=6466957)           .400 kV     94.828 %     
+(ID=8583035)           .400 kV     94.819 %     
+(ID=6373191)           .400 kV     94.817 %     
+(ID=Bus-501679473)     .400 kV     94.800 %     
+(ID=106941834)         .400 kV     94.763 %     
+(ID=6373195)           .400 kV     94.756 %     
+(ID=Bus-501678791)     .400 kV     94.625 %     
+(ID=6373207)           .400 kV     94.618 %     
+(ID=Bus-501679333)     .400 kV     94.317 %     
+(ID=Bus-511429321)     .400 kV     93.979 %     
+(ID=6372921)           .400 kV     93.948 %     
+(ID=65459642)          .400 kV     93.948 %     
+(ID=92438301)          .400 kV     93.650 %     
+(ID=8581598)           .400 kV     93.631 %     
+(ID=45001391)          .400 kV     93.483 %     
+(ID=6451173)           .400 kV     93.365 %     
+(ID=45024419)          .400 kV     93.359 %     
+(ID=8580186)           .400 kV     93.351 %     
+(ID=6335259)           .400 kV     93.224 %     
+(ID=72470174)          .400 kV     92.654 %     
+Abgeschlossen
+Lastfluss beendet für Projekt: MN_1_Altstadt - Reduzierung
+Berechnung beendet am 12/31/2026 12:14:41 PM
+Lade Ergebnisse in den Plan
+Ergebnisse wurden geladen in 00:00:00.2212651
+Zahl der neuen oder geänderten Grafikobjekte im Projekt: 0
+Zahl der neuen oder geänderten Hilfs-Grafikobjekte im Projekt: 0
+Lastfluss für Projekt MN_1_Altstadt - Reduzierung/Szenario Base-Network um 12/31/2026 12:14:57 PM wird gestaret
+Alte Resultate werden gelöscht
+Lastfluss gestartet für Projekt: MN_1_Altstadt - Reduzierung Szenario: Base-Network und Betriebsdaten: Default
+Topologieerkennung gestartet ...
+Erw. Newton-Raphson
+Netzaufbau gestartet ...
+Area/Zone des Elements unterscheidet sich von seinem angeschlossenen Knoten. Area/Zone wird vom angeschlossenen Knoten übernommen.
+Element                  Knoten                 
+(ID=Load-533916108)      (ID=43794054)          
+(ID=Load-533901882)      (ID=Bus-533901914)     
+(ID=Load-533924181)      (ID=Bus-534320062)     
+(ID=Load-527162182)      (ID=Bus-527782407)     
+(ID=Load-501674658)      (ID=Bus-501674694)     
+(ID=Load-501674006)      (ID=6464759)           
+(ID=Load-501679128)      (ID=Bus-501679157)     
+(ID=Load-501678866)      (ID=Bus-501678996)     
+(ID=Load-522492296)      (ID=Bus-522492695)     
+(ID=Load-501676185)      (ID=6465937)           
+(ID=Load-1799107198)     (ID=Bus-526726099)     
+(ID=Load-501679308)      (ID=Bus-501679333)     
+(ID=Load-501675619)      (ID=6465589)           
+(ID=Load-501677054)      (ID=6466571)           
+(ID=Load-516189793)      (ID=Bus-516189785)     
+(ID=Load-501677263)      (ID=Bus-501677286)     
+(ID=Load-501677183)      (ID=8925442-1)         
+(ID=Load-501674581)      (ID=Bus-501674617)     
+(ID=Load-210893812)      (ID=Bus-526724480)     
+(ID=Load-501676892)      (ID=Bus-501676929)     
+(ID=Load-501677590)      (ID=Bus-501677618)     
+(ID=Load-501679535)      (ID=6372861)           
+(ID=Load-501674468)      (ID=6465731)           
+(ID=Load-501679437)      (ID=Bus-501679473)     
+(ID=Load-510231254)      (ID=Bus-510231249)     
+(ID=Load-501674752)      (ID=Bus-501674772)     
+(ID=Load-524228835)      (ID=Bus-511429321)     
+(ID=Load-501677901)      (ID=Bus-501677926)     
+(ID=Load-501674315)      (ID=Bus-501674399)     
+(ID=Load-501673821)      (ID=8052258)           
+(ID=Load-519990036)      (ID=Bus-519990025)     
+(ID=Load-1400329651)     (ID=6465725)           
+(ID=Load-624840305)      (ID=6465121)           
+(ID=Load-501675534)      (ID=6466013)           
+(ID=Load-501679230)      (ID=8932156-1)         
+(ID=Load-501675403)      (ID=93771633)          
+(ID=Load-501676332)      (ID=6466199)           
+(ID=Load-768318999)      (ID=Bus-526723435)     
+(ID=Load-511429330)      (ID=Bus-511429321)     
+(ID=Load-513775521)      (ID=Bus-513775578)     
+(ID=Load-501676782)      (ID=8071129)           
+(ID=Load-501677341)      (ID=Bus-501677417)     
+(ID=Load-510231177)      (ID=Bus-510231133)     
+(ID=Load-501674162)      (ID=Bus-501674223)     
+(ID=Load-501675952)      (ID=Bus-501675976)     
+(ID=Load-501675830)      (ID=Bus-501675875)     
+(ID=Load-526722503)      (ID=Bus-526722639)     
+(ID=Load-501676025)      (ID=8071159)           
+(ID=Load-501675269)      (ID=6465681)           
+Weitere 3 Nachrichten werden nicht angezeigt (Nachrichtenanzahllimit: 50)...
+Netzaufbau beendet
+...Beginn der Berechnung....
+i    r              |δx|           α              ID                       
+1    1.2078e-001    2.2267e-001    1.0000e+000    (ID=48076475)            
+2    1.0473e-001    1.3559e-001    1.0000e+000    (ID=Area/Zone/Network)     
+3    1.4767e-002    4.8920e-002    1.0000e+000    (ID=Area/Zone/Network)     
+-> Grenzwerte überprüfen ...
+Keine Grenzwerte überschritten
+4    7.1251e-005    9.0976e-004    1.0000e+000    (ID=48076475)            
+Lastfluss konvergierte nach 4 Iterationen
+Netzverluste Wirkleistung:  138.597 kW   
+Netzverluste Blindleistung: 522.901 kvar 
+Ergebnisse zuweisen ...
+Overloaded Elements:
+(ID=8925442)     104.749 %     
+Elemente mit Delta-Winkelverletzung:
+(ID=Spiegelstr. 10)              2.232 °     
+(ID=Obernstr. 23)                2.161 °     
+(ID=Klasingstr. 19)              2.077 °     
+(ID=Alter Markt 1)               2.040 °     
+(ID=Altstädter Kirchstr. 14)     2.024 °     
+Knoten mit Spannungsverletzung:
+(ID=45001391)     .400 kV     94.924 %     
+(ID=6451173)      .400 kV     94.836 %     
+(ID=45024419)     .400 kV     94.831 %     
+(ID=8580186)      .400 kV     94.824 %     
+(ID=6335259)      .400 kV     94.725 %     
+(ID=72470174)     .400 kV     94.273 %     
+Abgeschlossen
+Lastfluss beendet für Projekt: MN_1_Altstadt - Reduzierung
+Berechnung beendet am 12/31/2026 12:14:57 PM
+Lade Ergebnisse in den Plan
+Ergebnisse wurden geladen in 00:00:00.2349959
+Lastfluss für Projekt MN_1_Altstadt - Reduzierung/Szenario Base-Network um 12/31/2026 12:15:09 PM wird gestaret
+Alte Resultate werden gelöscht
+Lastfluss gestartet für Projekt: MN_1_Altstadt - Reduzierung Szenario: Base-Network und Betriebsdaten: Default
+Topologieerkennung gestartet ...
+Erw. Newton-Raphson
+Netzaufbau gestartet ...
+Area/Zone des Elements unterscheidet sich von seinem angeschlossenen Knoten. Area/Zone wird vom angeschlossenen Knoten übernommen.
+Element                  Knoten                 
+(ID=Load-533916108)      (ID=43794054)          
+(ID=Load-533901882)      (ID=Bus-533901914)     
+(ID=Load-533924181)      (ID=Bus-534320062)     
+(ID=Load-527162182)      (ID=Bus-527782407)     
+(ID=Load-501674658)      (ID=Bus-501674694)     
+(ID=Load-501674006)      (ID=6464759)           
+(ID=Load-501679128)      (ID=Bus-501679157)     
+(ID=Load-501678866)      (ID=Bus-501678996)     
+(ID=Load-522492296)      (ID=Bus-522492695)     
+(ID=Load-501676185)      (ID=6465937)           
+(ID=Load-1799107198)     (ID=Bus-526726099)     
+(ID=Load-501679308)      (ID=Bus-501679333)     
+(ID=Load-501675619)      (ID=6465589)           
+(ID=Load-501677054)      (ID=6466571)           
+(ID=Load-516189793)      (ID=Bus-516189785)     
+(ID=Load-501677263)      (ID=Bus-501677286)     
+(ID=Load-501677183)      (ID=8925442-1)         
+(ID=Load-501674581)      (ID=Bus-501674617)     
+(ID=Load-210893812)      (ID=Bus-526724480)     
+(ID=Load-501676892)      (ID=Bus-501676929)     
+(ID=Load-501677590)      (ID=Bus-501677618)     
+(ID=Load-501679535)      (ID=6372861)           
+(ID=Load-501674468)      (ID=6465731)           
+(ID=Load-501679437)      (ID=Bus-501679473)     
+(ID=Load-510231254)      (ID=Bus-510231249)     
+(ID=Load-501674752)      (ID=Bus-501674772)     
+(ID=Load-524228835)      (ID=Bus-511429321)     
+(ID=Load-501677901)      (ID=Bus-501677926)     
+(ID=Load-501674315)      (ID=Bus-501674399)     
+(ID=Load-501673821)      (ID=8052258)           
+(ID=Load-519990036)      (ID=Bus-519990025)     
+(ID=Load-1400329651)     (ID=6465725)           
+(ID=Load-624840305)      (ID=6465121)           
+(ID=Load-501675534)      (ID=6466013)           
+(ID=Load-501679230)      (ID=8932156-1)         
+(ID=Load-501675403)      (ID=93771633)          
+(ID=Load-501676332)      (ID=6466199)           
+(ID=Load-768318999)      (ID=Bus-526723435)     
+(ID=Load-511429330)      (ID=Bus-511429321)     
+(ID=Load-513775521)      (ID=Bus-513775578)     
+(ID=Load-501676782)      (ID=8071129)           
+(ID=Load-501677341)      (ID=Bus-501677417)     
+(ID=Load-510231177)      (ID=Bus-510231133)     
+(ID=Load-501674162)      (ID=Bus-501674223)     
+(ID=Load-501675952)      (ID=Bus-501675976)     
+(ID=Load-501675830)      (ID=Bus-501675875)     
+(ID=Load-526722503)      (ID=Bus-526722639)     
+(ID=Load-501676025)      (ID=8071159)           
+(ID=Load-501675269)      (ID=6465681)           
+Weitere 3 Nachrichten werden nicht angezeigt (Nachrichtenanzahllimit: 50)...
+Netzaufbau beendet
+...Beginn der Berechnung....
+i    r              |δx|           α              ID                       
+1    1.2078e-001    2.2267e-001    1.0000e+000    (ID=48076475)            
+2    1.0473e-001    1.3559e-001    1.0000e+000    (ID=Area/Zone/Network)     
+3    1.4767e-002    4.8920e-002    1.0000e+000    (ID=Area/Zone/Network)     
+-> Grenzwerte überprüfen ...
+Keine Grenzwerte überschritten
+4    7.1251e-005    9.0976e-004    1.0000e+000    (ID=48076475)            
+Lastfluss konvergierte nach 4 Iterationen
+Netzverluste Wirkleistung:  138.597 kW   
+Netzverluste Blindleistung: 522.901 kvar 
+Ergebnisse zuweisen ...
+Overloaded Elements:
+(ID=8925442)     104.749 %     
+Elemente mit Delta-Winkelverletzung:
+(ID=Spiegelstr. 10)              2.232 °     
+(ID=Obernstr. 23)                2.161 °     
+(ID=Klasingstr. 19)              2.077 °     
+(ID=Alter Markt 1)               2.040 °     
+(ID=Altstädter Kirchstr. 14)     2.024 °     
+Knoten mit Spannungsverletzung:
+(ID=45001391)     .400 kV     94.924 %     
+(ID=6451173)      .400 kV     94.836 %     
+(ID=45024419)     .400 kV     94.831 %     
+(ID=8580186)      .400 kV     94.824 %     
+(ID=6335259)      .400 kV     94.725 %     
+(ID=72470174)     .400 kV     94.273 %     
+Abgeschlossen
+Lastfluss beendet für Projekt: MN_1_Altstadt - Reduzierung
+Berechnung beendet am 12/31/2026 12:15:09 PM
+Lade Ergebnisse in den Plan
+Ergebnisse wurden geladen in 00:00:00.6992199
+Lastfluss für Projekt MN_1_Altstadt - Reduzierung/Szenario Base-Network um 12/31/2026 12:17:08 PM wird gestaret
+Alte Resultate werden gelöscht
+Lastfluss gestartet für Projekt: MN_1_Altstadt - Reduzierung Szenario: Base-Network und Betriebsdaten: Default
+Topologieerkennung gestartet ...
+Erw. Newton-Raphson
+Netzaufbau gestartet ...
+Area/Zone des Elements unterscheidet sich von seinem angeschlossenen Knoten. Area/Zone wird vom angeschlossenen Knoten übernommen.
+Element                  Knoten                 
+(ID=Load-533916108)      (ID=43794054)          
+(ID=Load-533901882)      (ID=Bus-533901914)     
+(ID=Load-533924181)      (ID=Bus-534320062)     
+(ID=Load-527162182)      (ID=Bus-527782407)     
+(ID=Load-501674658)      (ID=Bus-501674694)     
+(ID=Load-501674006)      (ID=6464759)           
+(ID=Load-501679128)      (ID=Bus-501679157)     
+(ID=Load-501678866)      (ID=Bus-501678996)     
+(ID=Load-522492296)      (ID=Bus-522492695)     
+(ID=Load-501676185)      (ID=6465937)           
+(ID=Load-1799107198)     (ID=Bus-526726099)     
+(ID=Load-501679308)      (ID=Bus-501679333)     
+(ID=Load-501675619)      (ID=6465589)           
+(ID=Load-501677054)      (ID=6466571)           
+(ID=Load-516189793)      (ID=Bus-516189785)     
+(ID=Load-501677263)      (ID=Bus-501677286)     
+(ID=Load-501677183)      (ID=8925442-1)         
+(ID=Load-501674581)      (ID=Bus-501674617)     
+(ID=Load-210893812)      (ID=Bus-526724480)     
+(ID=Load-501676892)      (ID=Bus-501676929)     
+(ID=Load-501677590)      (ID=Bus-501677618)     
+(ID=Load-501679535)      (ID=6372861)           
+(ID=Load-501674468)      (ID=6465731)           
+(ID=Load-501679437)      (ID=Bus-501679473)     
+(ID=Load-510231254)      (ID=Bus-510231249)     
+(ID=Load-501674752)      (ID=Bus-501674772)     
+(ID=Load-524228835)      (ID=Bus-511429321)     
+(ID=Load-501677901)      (ID=Bus-501677926)     
+(ID=Load-501674315)      (ID=Bus-501674399)     
+(ID=Load-501673821)      (ID=8052258)           
+(ID=Load-519990036)      (ID=Bus-519990025)     
+(ID=Load-1400329651)     (ID=6465725)           
+(ID=Load-624840305)      (ID=6465121)           
+(ID=Load-501675534)      (ID=6466013)           
+(ID=Load-501679230)      (ID=8932156-1)         
+(ID=Load-501675403)      (ID=93771633)          
+(ID=Load-501676332)      (ID=6466199)           
+(ID=Load-768318999)      (ID=Bus-526723435)     
+(ID=Load-511429330)      (ID=Bus-511429321)     
+(ID=Load-513775521)      (ID=Bus-513775578)     
+(ID=Load-501676782)      (ID=8071129)           
+(ID=Load-501677341)      (ID=Bus-501677417)     
+(ID=Load-510231177)      (ID=Bus-510231133)     
+(ID=Load-501674162)      (ID=Bus-501674223)     
+(ID=Load-501675952)      (ID=Bus-501675976)     
+(ID=Load-501675830)      (ID=Bus-501675875)     
+(ID=Load-526722503)      (ID=Bus-526722639)     
+(ID=Load-501676025)      (ID=8071159)           
+(ID=Load-501675269)      (ID=6465681)           
+Weitere 3 Nachrichten werden nicht angezeigt (Nachrichtenanzahllimit: 50)...
+Netzaufbau beendet
+...Beginn der Berechnung....
+i    r              |δx|           α              ID                       
+1    1.2078e-001    2.2267e-001    1.0000e+000    (ID=48076475)            
+2    1.0473e-001    1.3559e-001    1.0000e+000    (ID=Area/Zone/Network)     
+3    1.4767e-002    4.8920e-002    1.0000e+000    (ID=Area/Zone/Network)     
+-> Grenzwerte überprüfen ...
+Keine Grenzwerte überschritten
+4    7.1251e-005    9.0976e-004    1.0000e+000    (ID=48076475)            
+Lastfluss konvergierte nach 4 Iterationen
+Netzverluste Wirkleistung:  138.597 kW   
+Netzverluste Blindleistung: 522.901 kvar 
+Ergebnisse zuweisen ...
+Overloaded Elements:
+(ID=8925442)     104.749 %     
+Elemente mit Delta-Winkelverletzung:
+(ID=Spiegelstr. 10)              2.232 °     
+(ID=Obernstr. 23)                2.161 °     
+(ID=Klasingstr. 19)              2.077 °     
+(ID=Alter Markt 1)               2.040 °     
+(ID=Altstädter Kirchstr. 14)     2.024 °     
+Knoten mit Spannungsverletzung:
+(ID=45001391)     .400 kV     94.924 %     
+(ID=6451173)      .400 kV     94.836 %     
+(ID=45024419)     .400 kV     94.831 %     
+(ID=8580186)      .400 kV     94.824 %     
+(ID=6335259)      .400 kV     94.725 %     
+(ID=72470174)     .400 kV     94.273 %     
+Abgeschlossen
+Lastfluss beendet für Projekt: MN_1_Altstadt - Reduzierung
+Berechnung beendet am 12/31/2026 12:17:09 PM
+Lade Ergebnisse in den Plan
+Ergebnisse wurden geladen in 00:00:00.4168733
